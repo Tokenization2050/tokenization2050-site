@@ -15,3 +15,17 @@ docs/TOKENIZATION_2050_impostazioni.md
 
 # Internal notes with private names - never publish
 docs/MAKE_SCENARIO.md
+
+# Registro fonti interno - non pubblicare
+docs/SOURCES.md
+
+# Lista CSD interna - non pubblicare
+docs/CSD_LISTA_MONDIALE.md
+docs/WATCHLIST.md
+
+# Loghi di terzi - non pubblicare
+LOGHI/enti/
+docs/LOGHI_LINK.md
+
+BOZZE/
+docs/MEMORIA_LAVORO.md
