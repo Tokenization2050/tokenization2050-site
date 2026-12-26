@@ -1,4 +1,4 @@
-{% from "_macros.njk" import socialLinks, whatsappButton %}
+{% from "_macros.njk" import socialLinks, whatsappButton, langSwitcher %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -31,6 +31,10 @@
   <link rel="apple-touch-icon" href="{{ config.brand.appleTouchIcon }}">
   <link rel="manifest" href="/assets/site.webmanifest">
   <meta name="theme-color" content="{{ config.brand.themeColor }}">
+
+  {# Alternate languages (only when this page exists in other languages) #}
+  {% if altUrls %}{% for l in langs %}{% if altUrls[l.code] %}<link rel="alternate" hreflang="{{ l.code }}" href="{{ config.site.url }}{{ altUrls[l.code] }}">
+  {% endif %}{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ config.site.url }}{{ altUrls.en }}">{% endif %}
 
   {# Canonical #}
   <link rel="canonical" href="{% block canonical %}{{ config.site.url }}{% endblock %}">
@@ -114,12 +118,14 @@
           {{ socialLinks(social, 16, "social-links--header") }}
           {% if whatsapp %}{{ whatsappButton(whatsapp, "Follow on WhatsApp", "btn-whatsapp--header") }}{% endif %}
         </div>
+        {{ langSwitcher(langs, "en", altUrls or {}) }}
       </div>
 
       <nav class="site-nav" aria-label="Main navigation">
         {# Main row = config.nav.primary; "More" dropdown = config.nav.secondary.
            On phones the "More" items are shown inline in the open menu. #}
         <ul class="nav-list">
+          <li><a href="/what-is-tokenization/"{% if currentSection === 'what' %} aria-current="page"{% endif %}>What is tokenization</a></li>
           {% for slug in config.nav.primary %}
           {% set section = sectionMap[slug] %}
           {% if section %}

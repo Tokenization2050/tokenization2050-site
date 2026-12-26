@@ -208,6 +208,7 @@ if (fs.existsSync(articlesDir)) {
       article.bodyHtml = marked(article.body || '', { breaks: false, gfm: true });
       article.dateFormatted = formatDate(article.publishedAt);
       article.dateShort = formatDateShort(article.publishedAt);
+      if (article.monthOnly) { const md = new Date(article.publishedAt); const mn = ['January','February','March','April','May','June','July','August','September','October','November','December']; article.dateFormatted = mn[md.getUTCMonth()] + ' ' + md.getUTCFullYear(); article.dateShort = article.dateFormatted; }
       article.readTime = readingTime(article.body || '');
       article.byline = config.site.byline;
       articles.push(article);
@@ -358,7 +359,8 @@ const latestHeadlines = articles.slice(0, 5).map((a) => ({
   timeAgo: timeAgo(a.publishedAt, Date.now()),
 }));
 
-const common = { config, data, buildDate, sectionMap, tickerItems, verifiedFigures, latestHeadlines, previewMode: PREVIEW, social, socialOthers, whatsapp, contactEmail };
+const langs = readJSON(path.join(CONTENT_DIR, 'i18n', 'langs.json'));
+const common = { langs, config, data, buildDate, sectionMap, tickerItems, verifiedFigures, latestHeadlines, previewMode: PREVIEW, social, socialOthers, whatsapp, contactEmail };
 
 // Warn about menu entries in config.nav that don't match a section slug
 for (const slug of [...config.nav.primary, ...config.nav.secondary]) {
@@ -384,8 +386,10 @@ for (const article of articles) {
   }
 }
 
+const altAll = (suffix) => Object.fromEntries(langs.map((l) => [l.code, l.path + suffix]));
 const homeHtml = nunjucks.render('home.njk', {
   ...common,
+  altUrls: altAll(''),
   pageTitle: 'Home',
   leadStory,
   latestArticles: latestArticles.slice(0, 8),
@@ -405,6 +409,7 @@ for (const article of articles) {
     ...common,
     pageTitle: article.title.replace('[SAMPLE] ', ''),
     currentSection: article.section,
+    altUrls: Object.fromEntries(langs.filter((l) => l.code === 'en' || (article.translations && article.translations[l.code])).map((l) => [l.code, l.code === 'en' ? '/' + article.section + '/' + article.id + '/' : l.path + article.section + '/' + article.id + '/'])),
     article,
     relatedArticles,
   });
@@ -458,6 +463,8 @@ for (const page of pages) {
     ...common,
     pageTitle: page.title,
     page,
+    currentSection: page.slug === 'what-is-tokenization' ? 'what' : undefined,
+    altUrls: page.slug === 'what-is-tokenization' ? altAll('what-is-tokenization/') : undefined,
   });
   writeOutput(path.join(OUTPUT_DIR, page.slug, 'index.html'), html);
 }
@@ -553,6 +560,9 @@ for (const page of pages) {
     changefreq: 'monthly',
   });
 }
+
+// --- Other languages (it, de, es, fr, hi, zh, ja) ---
+require('./i18n-build.js')({ ROOT, CONTENT_DIR, OUTPUT_DIR, config, langs, articles, social, whatsapp, contactEmail, buildDate, nunjucks, writeOutput, readJSON, marked, sitemapUrls, formatDateShort });
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

@@ -1,0 +1,84 @@
+{% from "_macros.njk" import socialLinks, whatsappButton, langSwitcher %}
+<!DOCTYPE html>
+<html lang="{{ lang.code }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ pageTitle }} — Tokenization 2050</title>
+  <meta name="description" content="{{ description or t.hero_text }}">
+  <meta property="og:title" content="{{ pageTitle }} — Tokenization 2050">
+  <meta property="og:description" content="{{ description or t.hero_text }}">
+  <meta property="og:type" content="{% block ogType %}website{% endblock %}">
+  <meta property="og:url" content="{{ siteUrl }}{{ canonicalPath }}">
+  <meta property="og:site_name" content="Tokenization 2050">
+  <meta property="og:locale" content="{{ lang.locale }}">
+  <meta property="og:image" content="{{ siteUrl }}{{ image or config.brand.shareImage }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="{{ config.brand.icon }}" type="image/svg+xml">
+  <link rel="icon" href="{{ config.brand.favicon32 }}" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="{{ config.brand.appleTouchIcon }}">
+  <link rel="manifest" href="/assets/site.webmanifest">
+  <meta name="theme-color" content="{{ config.brand.themeColor }}">
+  <link rel="canonical" href="{{ siteUrl }}{{ canonicalPath }}">
+  {% for l in langs %}{% if altUrls[l.code] %}<link rel="alternate" hreflang="{{ l.code }}" href="{{ siteUrl }}{{ altUrls[l.code] }}">
+  {% endif %}{% endfor %}<link rel="alternate" hreflang="x-default" href="{{ siteUrl }}{{ altUrls.en }}">
+  <link rel="preload" href="/assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">↓</a>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <a href="{{ lang.path }}" class="site-logo" aria-label="Tokenization 2050">
+          <img src="{{ config.brand.logo }}" alt="Tokenization 2050" width="{{ config.brand.logoWidth }}" height="{{ config.brand.logoHeight }}">
+        </a>
+        <div class="header-right">
+          {{ socialLinks(social, 16, "social-links--header") }}
+          {% if whatsapp %}{{ whatsappButton(whatsapp, t.follow, "btn-whatsapp--header") }}{% endif %}
+        </div>
+        {{ langSwitcher(langs, lang.code, altUrls) }}
+      </div>
+      <nav class="site-nav i18n-nav open" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="{{ lang.path }}">{{ t.home }}</a></li>
+          <li><a href="{{ lang.path }}what-is-tokenization/">{{ t.what }}</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="{{ lang.path }}" class="site-logo"><img src="{{ config.brand.logo }}" alt="Tokenization 2050" width="{{ config.brand.logoWidth }}" height="{{ config.brand.logoHeight }}" loading="lazy"></a>
+          <p>{{ t.tag }}</p>
+          {% if contactEmail %}<p class="footer-email"><a href="mailto:{{ contactEmail }}">{{ contactEmail }}</a></p>{% endif %}
+        </div>
+        <div class="footer-nav">
+          <div class="footer-nav-group">
+            <h2>{{ t.legal }}</h2>
+            <ul>
+              <li><a href="/about/">About</a></li>
+              <li><a href="/editorial-standards/">Editorial Standards</a></li>
+              <li><a href="/privacy/">Privacy Policy</a></li>
+              <li><a href="/legal/">Legal Notice</a></li>
+              <li><a href="/">English edition</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-disclaimer">{{ t.disc }}</p>
+        <p class="footer-copyright">{{ config.site.copyright }}</p>
+      </div>
+    </div>
+  </footer>
+  {% if whatsapp %}<div class="whatsapp-sticky">{{ whatsappButton(whatsapp, t.follow, "btn-whatsapp--sticky") }}</div>{% endif %}
+</body>
+</html>

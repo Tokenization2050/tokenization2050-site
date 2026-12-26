@@ -1,5 +1,6 @@
 /* ==========================================================================
-   Tokenization 2050 — site behaviour (no cookies, no tracking, no libraries)
+   Tokenization 2050 — site behaviour (no cookies, no tracking, no libraries;
+   the only third-party code is the MailerLite sign-up form, loaded when the visitor clicks Subscribe)
    Every feature here is an enhancement: the page is complete without it.
    prefers-reduced-motion is respected everywhere.
    ========================================================================== */
@@ -299,6 +300,35 @@
     io.observe(section);
   }
 
+  /* ---- Newsletter: load the MailerLite form only after the visitor clicks ---- */
+  function initNewsletter() {
+    var boxes = document.querySelectorAll('.newsletter-embed');
+    if (!boxes.length) return;
+    var loaded = false;
+    function loadScript(account) {
+      if (loaded) return;
+      loaded = true;
+      window.ml = window.ml || function () { (window.ml.q = window.ml.q || []).push(arguments); };
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://assets.mailerlite.com/js/universal.js';
+      document.head.appendChild(s);
+      window.ml('account', account);
+    }
+    Array.prototype.forEach.call(boxes, function (box) {
+      var btn = box.querySelector('.newsletter-open');
+      if (!btn) return;
+      btn.hidden = false;
+      btn.addEventListener('click', function () {
+        var holder = document.createElement('div');
+        holder.className = 'ml-embedded';
+        holder.setAttribute('data-form', box.getAttribute('data-ml-form'));
+        btn.parentNode.replaceChild(holder, btn);
+        loadScript(box.getAttribute('data-ml-account'));
+      });
+    });
+  }
+
   ready(function () {
     initMoreMenu();
     initTicker();
@@ -306,5 +336,6 @@
     initCounters();
     initReveal();
     initCharts();
+    initNewsletter();
   });
 })();

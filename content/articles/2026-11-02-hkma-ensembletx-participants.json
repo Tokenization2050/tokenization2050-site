@@ -1,0 +1,63 @@
+{
+  "id": "hkma-ensembletx-participants",
+  "draft": false,
+  "title": "Hong Kong’s EnsembleTX now lists 32 participants",
+  "section": "infrastructure",
+  "summary": "An HKMA annex lists 12 tokenised deposit banks and 20 other industry participants in EnsembleTX, the interbank tokenised deposit settlement project.",
+  "body": "An annex published by the Hong Kong Monetary Authority in November 2026 lists the participants in EnsembleTX, which settles interbank tokenised deposits in a real-value setting.\n\nThere are 12 tokenised deposit banks, five of which joined in 2026 (Bank of Communications (Hong Kong), China CITIC Bank International, ICBC (Asia), Industrial Bank Hong Kong Branch and Nanyang Commercial Bank) and seven in 2025. A further 20 industry participants include BlackRock, Franklin Templeton, HKEX, CMU OmniClear and HashKey Group.\n\nThe page does not mention a central bank digital currency.",
+  "sources": [
+    {
+      "label": "HKMA, EnsembleTX participants annex (press release, November 2026)",
+      "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261102e5a1.pdf",
+      "date": "2026-11"
+    }
+  ],
+  "publishedAt": "2026-11-02T00:00:00Z",
+  "tags": [
+    "hkma",
+    "hong-kong",
+    "tokenised-deposits",
+    "ensembletx"
+  ],
+  "isSample": false,
+  "image": "/assets/img/articles/hkma-ensembletx-participants.gif",
+  "imageAlt": "Tokenization 2050 card: 32. Participants in Hong Kong's EnsembleTX.",
+  "monthOnly": true,
+  "translations": {
+    "it": {
+      "title": "L’EnsembleTX di Hong Kong conta ora 32 partecipanti",
+      "summary": "Un allegato dell’HKMA elenca 12 banche con depositi tokenizzati e altri 20 partecipanti di settore in EnsembleTX, il progetto di regolamento interbancario di depositi tokenizzati.",
+      "body": "Un allegato pubblicato a novembre 2026 dall’Autorità monetaria di Hong Kong (HKMA) elenca i partecipanti a EnsembleTX, che regola depositi tokenizzati interbancari in un contesto a valore reale.\n\nSono 12 le banche con depositi tokenizzati, cinque entrate nel 2026 (Bank of Communications (Hong Kong), China CITIC Bank International, ICBC (Asia), Industrial Bank Hong Kong Branch e Nanyang Commercial Bank) e sette nel 2025. Altri 20 partecipanti di settore includono BlackRock, Franklin Templeton, HKEX, CMU OmniClear e HashKey Group.\n\nLa pagina non menziona una valuta digitale di banca centrale."
+    },
+    "de": {
+      "title": "Hongkongs EnsembleTX zählt nun 32 Teilnehmer",
+      "summary": "Ein HKMA-Anhang nennt 12 Banken mit tokenisierten Einlagen und 20 weitere Branchenteilnehmer bei EnsembleTX, dem Projekt zur Abwicklung tokenisierter Interbankeinlagen.",
+      "body": "Ein im November 2026 veröffentlichter Anhang der Hong Kong Monetary Authority führt die Teilnehmer von EnsembleTX auf, das tokenisierte Interbankeinlagen im Echtwert-Umfeld abwickelt.\n\nEs gibt 12 Banken mit tokenisierten Einlagen, fünf davon 2026 beigetreten (Bank of Communications (Hong Kong), China CITIC Bank International, ICBC (Asia), Industrial Bank Hong Kong Branch und Nanyang Commercial Bank), sieben 2025. Weitere 20 Branchenteilnehmer sind unter anderem BlackRock, Franklin Templeton, HKEX, CMU OmniClear und HashKey Group.\n\nDie Seite erwähnt keine digitale Zentralbankwährung."
+    },
+    "es": {
+      "title": "EnsembleTX de Hong Kong ya cuenta con 32 participantes",
+      "summary": "Un anexo de la HKMA enumera 12 bancos con depósitos tokenizados y otros 20 participantes del sector en EnsembleTX, el proyecto de liquidación interbancaria de depósitos tokenizados.",
+      "body": "Un anexo publicado en noviembre de 2026 por la Autoridad Monetaria de Hong Kong (HKMA) enumera los participantes de EnsembleTX, que liquida depósitos tokenizados interbancarios en un entorno de valor real.\n\nHay 12 bancos con depósitos tokenizados, cinco incorporados en 2026 (Bank of Communications (Hong Kong), China CITIC Bank International, ICBC (Asia), Industrial Bank Hong Kong Branch y Nanyang Commercial Bank) y siete en 2025. Otros 20 participantes del sector incluyen BlackRock, Franklin Templeton, HKEX, CMU OmniClear y HashKey Group.\n\nLa página no menciona una moneda digital de banco central."
+    },
+    "fr": {
+      "title": "EnsembleTX à Hong Kong compte désormais 32 participants",
+      "summary": "Une annexe de la HKMA recense 12 banques de dépôts tokenisés et 20 autres acteurs du secteur dans EnsembleTX, le projet de règlement interbancaire de dépôts tokenisés.",
+      "body": "Une annexe publiée en novembre 2026 par l’Autorité monétaire de Hong Kong (HKMA) recense les participants d’EnsembleTX, qui règle des dépôts tokenisés interbancaires dans un environnement de valeur réelle.\n\nOn compte 12 banques de dépôts tokenisés, dont cinq ont rejoint le projet en 2026 (Bank of Communications (Hong Kong), China CITIC Bank International, ICBC (Asia), Industrial Bank Hong Kong Branch et Nanyang Commercial Bank) et sept en 2025. Vingt autres acteurs du secteur incluent BlackRock, Franklin Templeton, HKEX, CMU OmniClear et HashKey Group.\n\nLa page ne mentionne pas de monnaie numérique de banque centrale."
+    },
+    "hi": {
+      "title": "हांगकांग के EnsembleTX में अब 32 प्रतिभागी",
+      "summary": "HKMA के एक अनुलग्नक में EnsembleTX के 12 टोकनाइज़्ड डिपॉज़िट बैंक और 20 अन्य उद्योग प्रतिभागी सूचीबद्ध हैं। यह अंतरबैंक टोकनाइज़्ड डिपॉज़िट निपटान की परियोजना है।",
+      "body": "हांगकांग मौद्रिक प्राधिकरण (HKMA) द्वारा नवंबर 2026 में प्रकाशित एक अनुलग्नक EnsembleTX के प्रतिभागियों की सूची देता है, जो वास्तविक-मूल्य वाले माहौल में अंतरबैंक टोकनाइज़्ड डिपॉज़िट का निपटान करता है।\n\n12 टोकनाइज़्ड डिपॉज़िट बैंक हैं, जिनमें पाँच 2026 में जुड़े (Bank of Communications (Hong Kong), China CITIC Bank International, ICBC (Asia), Industrial Bank Hong Kong Branch और Nanyang Commercial Bank) और सात 2025 में। अन्य 20 उद्योग प्रतिभागियों में BlackRock, Franklin Templeton, HKEX, CMU OmniClear और HashKey Group शामिल हैं।\n\nपृष्ठ पर केंद्रीय बैंक डिजिटल मुद्रा का उल्लेख नहीं है।"
+    },
+    "zh": {
+      "title": "香港EnsembleTX参与方增至32家",
+      "summary": "香港金管局附件列出EnsembleTX的12家代币化存款银行和20家其他业界参与方；该项目用于银行间代币化存款结算。",
+      "body": "香港金融管理局（HKMA）于2026年11月发布的附件列出了EnsembleTX的参与方，该项目在真实价值环境中结算银行间代币化存款。\n\n共有12家代币化存款银行，其中5家于2026年加入（交通银行（香港）、中信银行（国际）、工银亚洲、兴业银行香港分行、南洋商业银行），7家于2025年加入。另有20家业界参与方，包括贝莱德、富兰克林邓普顿、港交所、CMU OmniClear和HashKey Group。\n\n该页面未提及央行数字货币。"
+    },
+    "ja": {
+      "title": "香港のEnsembleTX、参加者は32に",
+      "summary": "HKMAの別添資料は、EnsembleTXの参加者として、トークン化預金を扱う銀行12行とその他の業界参加者20を挙げています。銀行間のトークン化預金の決済プロジェクトです。",
+      "body": "香港金融管理局（HKMA）が2026年11月に公表した別添資料は、実際の価値を使う環境で銀行間のトークン化預金を決済するEnsembleTXの参加者を挙げています。\n\nトークン化預金を扱う銀行は12行で、うち5行が2026年に参加（交通銀行（香港）、中信銀行（国際）、ICBC（アジア）、興業銀行香港支店、南洋商業銀行）、7行が2025年に参加しました。ほかに業界参加者が20あり、BlackRock、Franklin Templeton、HKEX、CMU OmniClear、HashKey Groupなどが含まれます。\n\nこのページには中央銀行デジタル通貨への言及はありません。"
+    }
+  }
+}

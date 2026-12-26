@@ -1,5 +1,5 @@
 {% extends "base.njk" %}
-{% from "_macros.njk" import figureCard %}
+{% from "_macros.njk" import figureCard, newsletterBlock %}
 
 {% block title %}Tokenization 2050 — Global Information Provider on Tokenization &amp; RWA{% endblock %}
 {% block ogTitle %}Tokenization 2050 — Tokenization &amp; Real-World Assets{% endblock %}
@@ -23,6 +23,7 @@
   <section class="lead-section">
     <article class="lead-story">
       {% if leadStory.isSample %}<div class="sample-banner">⚠ SAMPLE CONTENT — For demonstration only</div>{% endif %}
+      {% if leadStory.image %}<a href="/{{ leadStory.section }}/{{ leadStory.id }}/" class="lead-image"><img src="{{ leadStory.image }}" alt="{{ leadStory.imageAlt }}" width="1080" height="1080"></a>{% endif %}
       <span class="section-label"><a href="/{{ leadStory.section }}/">{{ leadStory.sectionName }}</a></span>
       <h2><a href="/{{ leadStory.section }}/{{ leadStory.id }}/">{{ leadStory.title | replace("[SAMPLE] ", "") }}</a></h2>
       <p class="lead-summary">{{ leadStory.summary }}</p>
@@ -43,6 +44,8 @@
     </aside>
   </section>
   {% endif %}
+
+  <p class="what-link"><a href="/what-is-tokenization/">New to the topic? What is tokenization? →</a></p>
 
   {# ---- KEY FIGURES ---- #}
   {# Only verified figures (filtered in build.js); hidden entirely when none #}
@@ -79,17 +82,7 @@
   {% endfor %}
 
   {# ---- NEWSLETTER ---- #}
-  <section class="newsletter-cta reveal" aria-label="Newsletter signup">
-    <div class="newsletter-inner">
-      <h3>Stay Informed</h3>
-      <p>Weekly digest of tokenization news, data, and analysis. No spam, unsubscribe anytime.</p>
-      <form class="newsletter-form" action="#" method="post" aria-label="Subscribe to newsletter">
-        <label for="newsletter-email" class="sr-only">Email address</label>
-        <input type="email" id="newsletter-email" name="email" placeholder="your@email.com" required aria-label="Email address">
-        <button type="submit">Subscribe</button>
-      </form>
-    </div>
-  </section>
+  {{ newsletterBlock(config, contactEmail) }}
 
 </div>
 {% endblock %}

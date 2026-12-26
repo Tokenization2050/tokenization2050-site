@@ -1,0 +1,62 @@
+{
+  "id": "clearstream-euroclear-network",
+  "draft": false,
+  "title": "Clearstream and Euroclear plan one open European network for digital assets",
+  "section": "infrastructure",
+  "summary": "The two securities depositories plan an open network, starting with tokenised Eurobonds. The first phase is targeted for 2028, subject to approvals.",
+  "body": "On 7 December 2026 Clearstream announced, with Euroclear, plans for an open European network for digital assets. The first use case is tokenised Eurobonds, a market Clearstream puts at more than €16 trillion.\n\nThe first phase is targeted for 2028, subject to approvals.\n\nMore detail is in the Clearstream release linked below.",
+  "sources": [
+    {
+      "label": "Clearstream media release, 7 December 2026",
+      "url": "https://www.clearstream.com/clearstream-en/newsroom/261207-5811666",
+      "date": "2026-12-07"
+    }
+  ],
+  "publishedAt": "2026-12-07T09:00:00Z",
+  "tags": [
+    "clearstream",
+    "euroclear",
+    "eurobonds",
+    "infrastructure"
+  ],
+  "isSample": false,
+  "image": "/assets/img/articles/clearstream-euroclear-network.gif",
+  "imageAlt": "Tokenization 2050 card: 2028. Clearstream and Euroclear plan one network for digital assets.",
+  "translations": {
+    "it": {
+      "title": "Clearstream ed Euroclear progettano un’unica rete europea aperta per gli asset digitali",
+      "summary": "I due depositari centrali progettano una rete aperta, a partire dagli Eurobond tokenizzati. La prima fase è prevista per il 2028, subordinata alle autorizzazioni.",
+      "body": "Il 7 dicembre 2026 Clearstream ha annunciato, insieme a Euroclear, il progetto di una rete europea aperta per gli asset digitali. Il primo caso d’uso sono gli Eurobond tokenizzati, un mercato che Clearstream stima in oltre 16.000 miliardi di euro.\n\nLa prima fase è prevista per il 2028, subordinata alle autorizzazioni.\n\nMaggiori dettagli nel comunicato di Clearstream indicato sotto."
+    },
+    "de": {
+      "title": "Clearstream und Euroclear planen ein offenes europäisches Netzwerk für digitale Vermögenswerte",
+      "summary": "Die beiden Zentralverwahrer planen ein offenes Netzwerk, zunächst für tokenisierte Eurobonds. Die erste Phase ist für 2028 vorgesehen, vorbehaltlich Genehmigungen.",
+      "body": "Am 7. Dezember 2026 gab Clearstream gemeinsam mit Euroclear Pläne für ein offenes europäisches Netzwerk für digitale Vermögenswerte bekannt. Erster Anwendungsfall sind tokenisierte Eurobonds, ein Markt, den Clearstream auf mehr als 16 Billionen Euro beziffert.\n\nDie erste Phase ist für 2028 vorgesehen, vorbehaltlich Genehmigungen.\n\nMehr Details stehen in der unten verlinkten Clearstream-Mitteilung."
+    },
+    "es": {
+      "title": "Clearstream y Euroclear planean una red europea abierta para activos digitales",
+      "summary": "Los dos depositarios planean una red abierta, empezando por los eurobonos tokenizados. La primera fase se prevé para 2028, sujeta a autorizaciones.",
+      "body": "El 7 de diciembre de 2026 Clearstream anunció, junto con Euroclear, planes para una red europea abierta de activos digitales. El primer caso de uso son los eurobonos tokenizados, un mercado que Clearstream cifra en más de 16 billones de euros.\n\nLa primera fase se prevé para 2028, sujeta a autorizaciones.\n\nMás detalles en el comunicado de Clearstream enlazado abajo."
+    },
+    "fr": {
+      "title": "Clearstream et Euroclear envisagent un réseau européen ouvert pour les actifs numériques",
+      "summary": "Les deux dépositaires envisagent un réseau ouvert, à commencer par les eurobonds tokenisés. La première phase est visée pour 2028, sous réserve d’autorisations.",
+      "body": "Le 7 décembre 2026, Clearstream a annoncé, avec Euroclear, un projet de réseau européen ouvert pour les actifs numériques. Le premier cas d’usage concerne les eurobonds tokenisés, un marché que Clearstream estime à plus de 16 000 milliards d’euros.\n\nLa première phase est visée pour 2028, sous réserve d’autorisations.\n\nPlus de détails dans le communiqué de Clearstream, lié ci-dessous."
+    },
+    "hi": {
+      "title": "क्लियरस्ट्रीम और यूरोक्लियर डिजिटल संपत्तियों के लिए एक खुला यूरोपीय नेटवर्क बनाने की योजना में",
+      "summary": "दोनों डिपॉज़िटरी टोकनाइज़्ड यूरोबॉन्ड से शुरू होने वाला खुला नेटवर्क बनाना चाहते हैं। पहला चरण 2028 के लिए लक्षित है, मंज़ूरियों पर निर्भर।",
+      "body": "7 दिसंबर 2026 को क्लियरस्ट्रीम ने यूरोक्लियर के साथ डिजिटल संपत्तियों के लिए एक खुले यूरोपीय नेटवर्क की योजना घोषित की। पहला उपयोग टोकनाइज़्ड यूरोबॉन्ड है, जिस बाज़ार को क्लियरस्ट्रीम 16 ट्रिलियन यूरो से अधिक का बताता है।\n\nपहला चरण 2028 के लिए लक्षित है, मंज़ूरियों पर निर्भर।\n\nअधिक विवरण नीचे दी गई क्लियरस्ट्रीम विज्ञप्ति में हैं।"
+    },
+    "zh": {
+      "title": "明讯与欧清计划建立开放的欧洲数字资产网络",
+      "summary": "两家证券存管机构计划建立一个开放网络，首先从代币化欧洲债券开始。第一阶段目标为2028年，须经批准。",
+      "body": "2026年12月7日，明讯（Clearstream）与欧清（Euroclear）宣布计划建立面向数字资产的开放欧洲网络。首个应用场景是代币化欧洲债券，明讯称该市场规模超过16万亿欧元。\n\n第一阶段目标为2028年，须获得批准。\n\n更多细节见下方链接的明讯新闻稿。"
+    },
+    "ja": {
+      "title": "クリアストリームとユーロクリア、デジタル資産の欧州オープンネットワークを計画",
+      "summary": "2つの証券保管振替機関は、トークン化ユーロ債から始まるオープンなネットワークを計画しています。第1段階は2028年が目標で、承認が前提です。",
+      "body": "2026年12月7日、クリアストリームはユーロクリアとともに、デジタル資産のための欧州オープンネットワーク構想を発表しました。最初の用途はトークン化ユーロ債で、クリアストリームはこの市場を16兆ユーロ超としています。\n\n第1段階は2028年が目標で、承認が前提です。\n\n詳細は下にリンクしたクリアストリームのリリースをご覧ください。"
+    }
+  }
+}

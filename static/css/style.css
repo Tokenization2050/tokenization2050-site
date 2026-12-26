@@ -790,6 +790,39 @@ table,
   background: var(--color-azure-600);
 }
 
+.newsletter-open {
+  padding: var(--sp-3) var(--sp-8);
+  background: var(--color-azure-700);
+  color: var(--color-white);
+  border: none;
+  border-radius: var(--radius);
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.newsletter-open:hover {
+  background: var(--color-azure-600);
+}
+
+.newsletter-open:focus-visible {
+  outline: 3px solid var(--color-azure-100);
+  outline-offset: 2px;
+}
+
+.newsletter-cta .newsletter-note {
+  font-size: 0.8125rem;
+  color: var(--color-muted);
+  margin: var(--sp-4) 0 0;
+}
+
+.newsletter-cta .newsletter-note a {
+  color: var(--color-azure-700);
+  text-decoration: underline;
+}
+
 /* --------------------------------------------------------------------------
    12. Article Page
    -------------------------------------------------------------------------- */
@@ -1997,3 +2030,25 @@ table,
   text-decoration-thickness: 1px;
   text-underline-offset: 2px;
 }
+
+/* ==========================================================================
+   Languages: switcher (flags) and CJK / Devanagari fonts
+   ========================================================================== */
+.lang-switch { position: relative; margin-left: var(--sp-3); }
+.lang-switch summary { list-style: none; display: flex; align-items: center; gap: 6px; cursor: pointer; padding: 6px 8px; border: 1px solid var(--color-border); border-radius: 6px; font-size: 0.8rem; font-weight: 600; background: #fff; color: var(--color-ink, #0F1A2E); }
+.lang-switch summary::-webkit-details-marker { display: none; }
+.lang-switch img { display: block; width: 22px; height: 15px; border-radius: 2px; box-shadow: 0 0 0 1px rgba(15,26,46,.15); }
+.lang-list { position: absolute; right: 0; top: calc(100% + 6px); z-index: 60; min-width: 170px; margin: 0; padding: 6px; list-style: none; background: #fff; border: 1px solid var(--color-border); border-radius: 8px; box-shadow: 0 8px 24px rgba(15,26,46,.12); }
+.lang-list a { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 6px; font-size: 0.9rem; text-decoration: none; color: var(--color-ink, #0F1A2E); }
+.lang-list a:hover, .lang-list a:focus-visible { background: #EFF6FF; }
+.lang-list a[aria-current="true"] { font-weight: 700; background: #DBEAFE; }
+.header-top .lang-switch { order: 5; }
+.article-hero { margin: var(--sp-6) 0; }
+.article-hero img, .lead-image img { width: 100%; height: auto; display: block; border-radius: 8px; }
+.card-image img { width: 100%; height: auto; display: block; border-radius: 6px; margin-bottom: var(--sp-3); }
+.what-link { margin: var(--sp-4) 0; font-weight: 600; }
+.i18n-nav { display: block; }
+html[lang="zh"] body, html[lang="zh"] h1, html[lang="zh"] h2, html[lang="zh"] h3, html[lang="zh"] h4 { font-family: Inter, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+html[lang="ja"] body, html[lang="ja"] h1, html[lang="ja"] h2, html[lang="ja"] h3, html[lang="ja"] h4 { font-family: Inter, "Hiragino Sans", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif; }
+html[lang="hi"] body, html[lang="hi"] h1, html[lang="hi"] h2, html[lang="hi"] h3, html[lang="hi"] h4 { font-family: Inter, "Nirmala UI", "Noto Sans Devanagari", "Mangal", sans-serif; }
+@media (max-width: 768px) { .lang-switch { margin-left: auto; } .lang-switch .lang-code { display: none; } }

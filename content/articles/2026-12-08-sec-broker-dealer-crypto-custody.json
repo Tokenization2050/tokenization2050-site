@@ -1,0 +1,62 @@
+{
+  "id": "sec-broker-dealer-crypto-custody",
+  "draft": false,
+  "title": "SEC proposes broker-dealer rules for tokenized securities and crypto assets",
+  "section": "regulation",
+  "summary": "The SEC proposes amendments to broker-dealer financial responsibility rules, including custody of tokenized securities and a new customer-protection rule for non-security crypto assets.",
+  "body": "On 8 December 2026 the SEC published press release 2026-126, proposing amendments to the financial responsibility rules for broker-dealers. The package covers tokenized securities, payment stablecoins and non-security crypto assets, with net capital haircuts for each, and rules on the custody of tokenized securities. It also proposes a new customer-protection rule for non-security crypto assets.\n\nThe proposal was published in the Federal Register on 17 December 2026. A 60-day public comment period runs from publication.\n\nThis is a proposal, not a final rule.",
+  "sources": [
+    {
+      "label": "SEC press release 2026-126, SEC proposes amendments to broker-dealer financial responsibility requirements for crypto assets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "date": "2026-12-08"
+    }
+  ],
+  "publishedAt": "2026-12-08T09:00:00Z",
+  "tags": [
+    "sec",
+    "broker-dealer",
+    "custody",
+    "tokenized-securities"
+  ],
+  "isSample": false,
+  "image": "/assets/img/articles/sec-broker-dealer-crypto-custody.gif",
+  "imageAlt": "Tokenization 2050 card: 60 days. SEC proposal on broker-dealer rules for tokenized securities.",
+  "translations": {
+    "it": {
+      "title": "La SEC propone regole per i broker-dealer su titoli tokenizzati e cripto-asset",
+      "summary": "La SEC propone modifiche alle regole di responsabilità finanziaria dei broker-dealer, comprese la custodia dei titoli tokenizzati e una nuova regola di tutela dei clienti per i cripto-asset non titoli.",
+      "body": "L’8 dicembre 2026 la SEC ha pubblicato il comunicato 2026-126 con proposte di modifica alle regole di responsabilità finanziaria dei broker-dealer. Il pacchetto riguarda titoli tokenizzati, stablecoin di pagamento e cripto-asset non titoli, con scarti (haircut) sul capitale netto per ciascuno, e regole sulla custodia dei titoli tokenizzati. Propone inoltre una nuova regola di tutela dei clienti per i cripto-asset non titoli.\n\nLa proposta è stata pubblicata nel Federal Register il 17 dicembre 2026. Da quella data decorrono 60 giorni per i commenti pubblici.\n\nÈ una proposta, non una regola definitiva."
+    },
+    "de": {
+      "title": "SEC schlägt Broker-Dealer-Regeln für tokenisierte Wertpapiere und Krypto-Assets vor",
+      "summary": "Die SEC schlägt Änderungen der Regeln zur finanziellen Verantwortung von Broker-Dealern vor, darunter die Verwahrung tokenisierter Wertpapiere und eine neue Kundenschutzregel für Krypto-Assets, die keine Wertpapiere sind.",
+      "body": "Am 8. Dezember 2026 veröffentlichte die SEC die Mitteilung 2026-126 mit Änderungsvorschlägen zu den Regeln zur finanziellen Verantwortung von Broker-Dealern. Das Paket betrifft tokenisierte Wertpapiere, Zahlungs-Stablecoins und Krypto-Assets, die keine Wertpapiere sind, mit Abschlägen (Haircuts) beim Nettokapital für jede Kategorie sowie Regeln zur Verwahrung tokenisierter Wertpapiere. Außerdem wird eine neue Kundenschutzregel für Krypto-Assets vorgeschlagen, die keine Wertpapiere sind.\n\nDer Vorschlag wurde am 17. Dezember 2026 im Federal Register veröffentlicht; ab dann läuft eine Kommentierungsfrist von 60 Tagen.\n\nEs handelt sich um einen Vorschlag, nicht um eine endgültige Regel."
+    },
+    "es": {
+      "title": "La SEC propone normas para broker-dealers sobre valores tokenizados y criptoactivos",
+      "summary": "La SEC propone cambios en las normas de responsabilidad financiera de los broker-dealers, incluida la custodia de valores tokenizados y una nueva norma de protección del cliente para criptoactivos que no son valores.",
+      "body": "El 8 de diciembre de 2026 la SEC publicó el comunicado 2026-126 con propuestas de modificación de las normas de responsabilidad financiera de los broker-dealers. El paquete abarca valores tokenizados, stablecoins de pago y criptoactivos que no son valores, con recortes (haircuts) del capital neto para cada uno, y normas sobre la custodia de valores tokenizados. También propone una nueva norma de protección del cliente para criptoactivos que no son valores.\n\nLa propuesta se publicó en el Federal Register el 17 de diciembre de 2026. Desde entonces corre un plazo de 60 días para comentarios públicos.\n\nEs una propuesta, no una norma definitiva."
+    },
+    "fr": {
+      "title": "La SEC propose des règles pour les broker-dealers sur les titres tokenisés et les crypto-actifs",
+      "summary": "La SEC propose de modifier les règles de responsabilité financière des broker-dealers, notamment la conservation des titres tokenisés et une nouvelle règle de protection des clients pour les crypto-actifs qui ne sont pas des titres.",
+      "body": "Le 8 décembre 2026, la SEC a publié le communiqué 2026-126 proposant de modifier les règles de responsabilité financière des broker-dealers. Le dispositif couvre les titres tokenisés, les stablecoins de paiement et les crypto-actifs qui ne sont pas des titres, avec des décotes (haircuts) sur le capital net pour chacun, et des règles sur la conservation des titres tokenisés. Il propose aussi une nouvelle règle de protection des clients pour les crypto-actifs qui ne sont pas des titres.\n\nLa proposition a été publiée au Federal Register le 17 décembre 2026. Une période de consultation publique de 60 jours court à partir de cette publication.\n\nIl s’agit d’une proposition, pas d’une règle définitive."
+    },
+    "hi": {
+      "title": "SEC ने टोकनाइज़्ड प्रतिभूतियों और क्रिप्टो संपत्तियों के लिए ब्रोकर-डीलर नियम प्रस्तावित किए",
+      "summary": "SEC ने ब्रोकर-डीलरों की वित्तीय जवाबदेही के नियमों में बदलाव प्रस्तावित किए हैं, जिनमें टोकनाइज़्ड प्रतिभूतियों की कस्टडी और प्रतिभूति न मानी जाने वाली क्रिप्टो संपत्तियों के लिए नया ग्राहक-संरक्षण नियम शामिल है।",
+      "body": "8 दिसंबर 2026 को SEC ने प्रेस विज्ञप्ति 2026-126 जारी की, जिसमें ब्रोकर-डीलरों की वित्तीय जवाबदेही के नियमों में बदलाव प्रस्तावित हैं। पैकेज में टोकनाइज़्ड प्रतिभूतियाँ, भुगतान स्टेबलकॉइन और प्रतिभूति न मानी जाने वाली क्रिप्टो संपत्तियाँ शामिल हैं, हर एक के लिए नेट कैपिटल में कटौती (हेयरकट) और टोकनाइज़्ड प्रतिभूतियों की कस्टडी के नियम हैं। साथ ही प्रतिभूति न मानी जाने वाली क्रिप्टो संपत्तियों के लिए नया ग्राहक-संरक्षण नियम प्रस्तावित है।\n\nप्रस्ताव 17 दिसंबर 2026 को Federal Register में प्रकाशित हुआ। प्रकाशन से 60 दिन की सार्वजनिक टिप्पणी अवधि चलती है।\n\nयह प्रस्ताव है, अंतिम नियम नहीं।"
+    },
+    "zh": {
+      "title": "美国证券交易委员会提出针对代币化证券和加密资产的经纪自营商规则",
+      "summary": "SEC建议修改经纪自营商财务责任规则，包括代币化证券的托管，以及针对非证券类加密资产的新客户保护规则。",
+      "body": "2026年12月8日，SEC发布新闻稿2026-126，建议修改经纪自营商的财务责任规则。方案涉及代币化证券、支付型稳定币和非证券类加密资产，对每一类都设有净资本折扣（haircut），并包含代币化证券托管规则。方案还提出针对非证券类加密资产的新客户保护规则。\n\n该提案已于2026年12月17日在《联邦公报》（Federal Register）公布，自公布之日起有60天公众评议期。\n\n这只是提案，并非最终规则。"
+    },
+    "ja": {
+      "title": "SEC、トークン化証券と暗号資産に関するブローカー・ディーラー規則を提案",
+      "summary": "SECは、ブローカー・ディーラーの財務責任規則の改正を提案しました。トークン化証券の保管や、証券でない暗号資産向けの新たな顧客保護規則を含みます。",
+      "body": "2026年12月8日、SECはプレスリリース2026-126で、ブローカー・ディーラーの財務責任規則の改正を提案しました。対象はトークン化証券、決済用ステーブルコイン、証券でない暗号資産で、それぞれに純資本のヘアカットを設け、トークン化証券の保管ルールも含みます。証券でない暗号資産向けの新たな顧客保護規則も提案しています。\n\n提案は2026年12月17日に連邦官報（Federal Register）に掲載され、掲載から60日間のパブリックコメント期間があります。\n\nこれは提案であり、最終規則ではありません。"
+    }
+  }
+}

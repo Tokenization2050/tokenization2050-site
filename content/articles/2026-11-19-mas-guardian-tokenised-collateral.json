@@ -1,0 +1,63 @@
+{
+  "id": "mas-guardian-tokenised-collateral",
+  "draft": false,
+  "title": "MAS publishes a tokenised collateral framework and settles MAS Bills against a wholesale CBDC",
+  "section": "regulation",
+  "summary": "In a keynote on 19 November 2026, MAS said it has published the Guardian Tokenised Collateral Framework and that S$100 million of MAS Bills were issued and settled against SGD CBDC in November.",
+  "body": "In his keynote at the Singapore FinTech Festival on 19 November 2026, MAS Managing Director Chia Der Jiun said MAS has published the Guardian Tokenised Collateral Framework, covering eligibility, custody, valuation, return and enforcement.\n\nHe also said S$100 million of MAS Bills were issued and settled against SGD CBDC in November, that MAS is updating its Guide on Tokenisation of Capital Markets Products, and that the BLOOM initiative has 24 members and published a Field Guide on 19 November. The SGD Testnet will be renamed SG Digital Ledger.",
+  "sources": [
+    {
+      "label": "MAS, Keynote address by the Managing Director at the Singapore FinTech Festival 2026",
+      "url": "https://www.mas.gov.sg/news/speeches/2026/keynote-address-by-md-at-the-singapore-fintech-festival-2026",
+      "date": "2026-11-19"
+    }
+  ],
+  "publishedAt": "2026-11-19T09:00:00Z",
+  "tags": [
+    "mas",
+    "singapore",
+    "tokenised-collateral",
+    "bloom",
+    "cbdc"
+  ],
+  "isSample": false,
+  "image": "/assets/img/articles/mas-guardian-tokenised-collateral.gif",
+  "imageAlt": "Tokenization 2050 card: S$100m. MAS Bills settled against SGD CBDC.",
+  "translations": {
+    "it": {
+      "title": "MAS pubblica un quadro per il collaterale tokenizzato e regola MAS Bills con una CBDC",
+      "summary": "In un intervento il 19 novembre 2026, la MAS ha detto di aver pubblicato il Guardian Tokenised Collateral Framework e che a novembre sono stati emessi e regolati 100 milioni di dollari di Singapore di MAS Bills contro SGD CBDC.",
+      "body": "Nel suo intervento al Singapore FinTech Festival il 19 novembre 2026, il direttore generale della MAS Chia Der Jiun ha detto che la MAS ha pubblicato il Guardian Tokenised Collateral Framework, che copre idoneità, custodia, valutazione, restituzione ed escussione.\n\nHa aggiunto che a novembre sono stati emessi e regolati 100 milioni di dollari di Singapore di MAS Bills contro SGD CBDC, che la MAS sta aggiornando la Guide on Tokenisation of Capital Markets Products e che l’iniziativa BLOOM ha 24 membri e il 19 novembre ha pubblicato una Field Guide. La SGD Testnet sarà ribattezzata SG Digital Ledger."
+    },
+    "de": {
+      "title": "MAS veröffentlicht Rahmen für tokenisierte Sicherheiten und wickelt MAS Bills gegen eine CBDC ab",
+      "summary": "In einer Grundsatzrede am 19. November 2026 sagte MAS, sie habe das Guardian Tokenised Collateral Framework veröffentlicht; im November seien MAS Bills über 100 Mio. S$ gegen SGD-CBDC ausgegeben und abgewickelt worden.",
+      "body": "In seiner Grundsatzrede beim Singapore FinTech Festival am 19. November 2026 sagte MAS-Geschäftsführer Chia Der Jiun, MAS habe das Guardian Tokenised Collateral Framework veröffentlicht; es umfasst Eignung, Verwahrung, Bewertung, Rückgabe und Verwertung.\n\nZudem seien im November MAS Bills über 100 Millionen S$ gegen SGD-CBDC ausgegeben und abgewickelt worden, MAS aktualisiere ihren Leitfaden zur Tokenisierung von Kapitalmarktprodukten, und die Initiative BLOOM habe 24 Mitglieder und am 19. November einen Field Guide veröffentlicht. Das SGD Testnet wird in SG Digital Ledger umbenannt."
+    },
+    "es": {
+      "title": "MAS publica un marco de colateral tokenizado y liquida MAS Bills frente a una CBDC",
+      "summary": "En un discurso el 19 de noviembre de 2026, MAS dijo haber publicado el Guardian Tokenised Collateral Framework y que en noviembre se emitieron y liquidaron 100 millones de dólares singapurenses de MAS Bills frente a SGD CBDC.",
+      "body": "En su discurso en el Singapore FinTech Festival el 19 de noviembre de 2026, el director gerente de MAS, Chia Der Jiun, dijo que MAS ha publicado el Guardian Tokenised Collateral Framework, que abarca elegibilidad, custodia, valoración, devolución y ejecución.\n\nAñadió que en noviembre se emitieron y liquidaron 100 millones de dólares singapurenses de MAS Bills frente a SGD CBDC, que MAS actualiza su Guide on Tokenisation of Capital Markets Products y que la iniciativa BLOOM tiene 24 miembros y publicó una Field Guide el 19 de noviembre. La SGD Testnet pasará a llamarse SG Digital Ledger."
+    },
+    "fr": {
+      "title": "MAS publie un cadre pour les garanties tokenisées et règle des MAS Bills contre une MNBC",
+      "summary": "Dans un discours le 19 novembre 2026, MAS a indiqué avoir publié le Guardian Tokenised Collateral Framework et que 100 millions de dollars de Singapour de MAS Bills ont été émis et réglés contre de la SGD CBDC en novembre.",
+      "body": "Dans son discours au Singapore FinTech Festival le 19 novembre 2026, le directeur général de MAS, Chia Der Jiun, a indiqué que MAS a publié le Guardian Tokenised Collateral Framework, qui couvre l’éligibilité, la conservation, la valorisation, la restitution et la réalisation.\n\nIl a ajouté que 100 millions de dollars de Singapour de MAS Bills ont été émis et réglés contre de la SGD CBDC en novembre, que MAS met à jour son Guide on Tokenisation of Capital Markets Products et que l’initiative BLOOM compte 24 membres et a publié un Field Guide le 19 novembre. Le SGD Testnet sera renommé SG Digital Ledger."
+    },
+    "hi": {
+      "title": "MAS ने टोकनाइज़्ड कोलेटरल ढाँचा प्रकाशित किया और CBDC के विरुद्ध MAS Bills का निपटान किया",
+      "summary": "19 नवंबर 2026 के भाषण में MAS ने बताया कि Guardian Tokenised Collateral Framework प्रकाशित हो चुका है और नवंबर में SGD CBDC के विरुद्ध 10 करोड़ सिंगापुर डॉलर के MAS Bills जारी और निपटाए गए।",
+      "body": "19 नवंबर 2026 को Singapore FinTech Festival में अपने भाषण में MAS के प्रबंध निदेशक Chia Der Jiun ने कहा कि MAS ने Guardian Tokenised Collateral Framework प्रकाशित किया है, जिसमें पात्रता, कस्टडी, मूल्यांकन, वापसी और प्रवर्तन शामिल हैं।\n\nउन्होंने यह भी कहा कि नवंबर में SGD CBDC के विरुद्ध 10 करोड़ सिंगापुर डॉलर के MAS Bills जारी और निपटाए गए, MAS अपनी Guide on Tokenisation of Capital Markets Products को अद्यतन कर रहा है, और BLOOM पहल के 24 सदस्य हैं तथा 19 नवंबर को उसकी Field Guide प्रकाशित हुई। SGD Testnet का नाम बदलकर SG Digital Ledger किया जाएगा।"
+    },
+    "zh": {
+      "title": "新加坡金管局发布代币化抵押品框架，并以批发央行数字货币结算MAS票据",
+      "summary": "新加坡金管局（MAS）在2026年11月19日的主旨演讲中表示，已发布Guardian代币化抵押品框架，11月以SGD CBDC发行并结算了1亿新元的MAS票据。",
+      "body": "2026年11月19日，MAS总裁Chia Der Jiun在新加坡金融科技节的主旨演讲中表示，MAS已发布Guardian代币化抵押品框架（Guardian Tokenised Collateral Framework），涵盖资格、托管、估值、返还和执行。\n\n他还表示，11月以SGD CBDC发行并结算了1亿新元的MAS票据；MAS正在更新《资本市场产品代币化指南》；BLOOM倡议有24名成员，并于11月19日发布了Field Guide。SGD Testnet将更名为SG Digital Ledger。"
+    },
+    "ja": {
+      "title": "MAS、トークン化担保の枠組みを公表し、CBDCでMAS債を決済",
+      "summary": "MASは2026年11月19日の基調講演で、Guardian Tokenised Collateral Frameworkを公表したこと、11月にSGD CBDCに対して1億シンガポールドルのMAS債を発行・決済したことを明らかにしました。",
+      "body": "2026年11月19日のシンガポール・フィンテック・フェスティバルの基調講演で、MASのChia Der Jiun専務理事は、MASがGuardian Tokenised Collateral Frameworkを公表したと述べました。適格性、保管、評価、返還、執行を扱います。\n\nまた、11月にSGD CBDCに対して1億シンガポールドルのMAS債を発行・決済したこと、MASが資本市場商品のトークン化に関するガイドを更新中であること、BLOOMの参加者が24で、11月19日にField Guideを公表したことも述べました。SGD Testnetは「SG Digital Ledger」に改称されます。"
+    }
+  }
+}

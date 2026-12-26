@@ -1,0 +1,62 @@
+{
+  "id": "dtcc-broadridge-onchain-voting",
+  "draft": false,
+  "title": "DTCC and Broadridge plan on-chain proxy voting for tokenized equities",
+  "section": "infrastructure",
+  "summary": "DTCC and Broadridge will enable on-chain asset servicing and governance, starting with proxy voting for DTC-tokenized equities. Launch is planned for the first half of 2027, pending regulatory review.",
+  "body": "On 7 December 2026 DTCC and Broadridge announced plans to enable on-chain asset servicing and governance, starting with proxy voting for equities tokenized by DTC. Launch is planned for the first half of 2027, pending regulatory review.\n\nBroadridge’s smart contracts have been tested in the DTCC Launchpad and work with its ProxyVote and ProxyEdge services. The approach is chain-agnostic.\n\nDTCC’s Tokenization Service launched on 28 October 2026; tokenized shares keep the same CUSIPs and shareholder rights.",
+  "sources": [
+    {
+      "label": "DTCC press release, DTCC and Broadridge to enable on-chain asset servicing and governance",
+      "url": "https://www.dtcc.com/press-releases/2026/DTCC-and-Broadridge-to-Enable-On-chain-Asset-Servicing-and-Governance",
+      "date": "2026-12-07"
+    }
+  ],
+  "publishedAt": "2026-12-07T10:00:00Z",
+  "tags": [
+    "dtcc",
+    "broadridge",
+    "proxy-voting",
+    "tokenized-equities"
+  ],
+  "isSample": false,
+  "image": "/assets/img/articles/dtcc-broadridge-onchain-voting.gif",
+  "imageAlt": "Tokenization 2050 card: H1 2027. DTCC and Broadridge plan on-chain proxy voting.",
+  "translations": {
+    "it": {
+      "title": "DTCC e Broadridge preparano il voto per delega on-chain per le azioni tokenizzate",
+      "summary": "DTCC e Broadridge abiliteranno servizi sugli asset e governance on-chain, a partire dal voto per delega sulle azioni tokenizzate da DTC. Il lancio è previsto per la prima metà del 2027, in attesa della revisione normativa.",
+      "body": "Il 7 dicembre 2026 DTCC e Broadridge hanno annunciato l’intenzione di abilitare servizi sugli asset e governance on-chain, a partire dal voto per delega sulle azioni tokenizzate da DTC. Il lancio è previsto per la prima metà del 2027, in attesa della revisione normativa.\n\nGli smart contract di Broadridge sono stati testati nel DTCC Launchpad e funzionano con i servizi ProxyVote e ProxyEdge. L’approccio è indipendente dalla blockchain.\n\nIl Tokenization Service di DTCC è partito il 28 ottobre 2026; le azioni tokenizzate mantengono gli stessi CUSIP e gli stessi diritti degli azionisti."
+    },
+    "de": {
+      "title": "DTCC und Broadridge planen Stimmrechtsvertretung on-chain für tokenisierte Aktien",
+      "summary": "DTCC und Broadridge wollen On-Chain-Asset-Servicing und -Governance ermöglichen, zunächst für die Stimmrechtsausübung bei von DTC tokenisierten Aktien. Start ist für das erste Halbjahr 2027 geplant, vorbehaltlich aufsichtsrechtlicher Prüfung.",
+      "body": "Am 7. Dezember 2026 kündigten DTCC und Broadridge an, On-Chain-Asset-Servicing und -Governance zu ermöglichen, beginnend mit der Stimmrechtsausübung (Proxy Voting) bei von DTC tokenisierten Aktien. Der Start ist für das erste Halbjahr 2027 geplant, vorbehaltlich aufsichtsrechtlicher Prüfung.\n\nDie Smart Contracts von Broadridge wurden im DTCC Launchpad getestet und arbeiten mit den Diensten ProxyVote und ProxyEdge zusammen. Der Ansatz ist Blockchain-unabhängig.\n\nDer Tokenization Service von DTCC startete am 28. Oktober 2026; tokenisierte Aktien behalten dieselben CUSIPs und Aktionärsrechte."
+    },
+    "es": {
+      "title": "DTCC y Broadridge preparan el voto por delegación on-chain para acciones tokenizadas",
+      "summary": "DTCC y Broadridge habilitarán servicios de activos y gobernanza on-chain, empezando por el voto por delegación de las acciones tokenizadas por DTC. El lanzamiento se prevé para el primer semestre de 2027, pendiente de revisión regulatoria.",
+      "body": "El 7 de diciembre de 2026 DTCC y Broadridge anunciaron planes para habilitar servicios de activos y gobernanza on-chain, empezando por el voto por delegación de las acciones tokenizadas por DTC. El lanzamiento se prevé para el primer semestre de 2027, pendiente de revisión regulatoria.\n\nLos contratos inteligentes de Broadridge se han probado en el DTCC Launchpad y funcionan con sus servicios ProxyVote y ProxyEdge. El enfoque es independiente de la cadena de bloques.\n\nEl Tokenization Service de DTCC se lanzó el 28 de octubre de 2026; las acciones tokenizadas conservan los mismos CUSIP y derechos de los accionistas."
+    },
+    "fr": {
+      "title": "DTCC et Broadridge préparent le vote par procuration on-chain pour les actions tokenisées",
+      "summary": "DTCC et Broadridge permettront des services sur titres et de gouvernance on-chain, en commençant par le vote par procuration des actions tokenisées par DTC. Lancement prévu au premier semestre 2027, sous réserve de l’examen réglementaire.",
+      "body": "Le 7 décembre 2026, DTCC et Broadridge ont annoncé leur projet de permettre des services sur titres et de gouvernance on-chain, en commençant par le vote par procuration pour les actions tokenisées par DTC. Le lancement est prévu au premier semestre 2027, sous réserve de l’examen réglementaire.\n\nLes smart contracts de Broadridge ont été testés dans le DTCC Launchpad et fonctionnent avec ses services ProxyVote et ProxyEdge. L’approche est indépendante de la blockchain.\n\nLe Tokenization Service de DTCC a été lancé le 28 octobre 2026 ; les actions tokenisées gardent les mêmes CUSIP et les mêmes droits d’actionnaire."
+    },
+    "hi": {
+      "title": "DTCC और Broadridge टोकनाइज़्ड इक्विटी के लिए ऑन-चेन प्रॉक्सी वोटिंग की योजना बना रहे हैं",
+      "summary": "DTCC और Broadridge ऑन-चेन एसेट सर्विसिंग और गवर्नेंस शुरू करेंगे, पहले DTC द्वारा टोकनाइज़्ड शेयरों की प्रॉक्सी वोटिंग से। लॉन्च 2027 की पहली छमाही के लिए नियोजित है, नियामकीय समीक्षा लंबित।",
+      "body": "7 दिसंबर 2026 को DTCC और Broadridge ने ऑन-चेन एसेट सर्विसिंग और गवर्नेंस शुरू करने की योजना घोषित की, जिसकी शुरुआत DTC द्वारा टोकनाइज़्ड शेयरों की प्रॉक्सी वोटिंग से होगी। लॉन्च 2027 की पहली छमाही के लिए नियोजित है, नियामकीय समीक्षा लंबित है।\n\nBroadridge के स्मार्ट कॉन्ट्रैक्ट DTCC Launchpad में परखे गए हैं और ProxyVote तथा ProxyEdge सेवाओं के साथ काम करते हैं। यह तरीका किसी एक ब्लॉकचेन पर निर्भर नहीं है।\n\nDTCC की Tokenization Service 28 अक्टूबर 2026 को शुरू हुई; टोकनाइज़्ड शेयरों के CUSIP और शेयरधारक अधिकार वही रहते हैं।"
+    },
+    "zh": {
+      "title": "DTCC与Broadridge计划为代币化股票提供链上代理投票",
+      "summary": "DTCC与Broadridge将提供链上资产服务和治理，首先是DTC代币化股票的代理投票。计划2027年上半年推出，有待监管审查。",
+      "body": "2026年12月7日，DTCC与Broadridge宣布计划提供链上资产服务和治理，首先从DTC代币化股票的代理投票开始。计划于2027年上半年推出，有待监管审查。\n\nBroadridge的智能合约已在DTCC Launchpad中测试，并与其ProxyVote和ProxyEdge服务配合使用。该方案不依赖特定区块链。\n\nDTCC的Tokenization Service已于2026年10月28日上线；代币化股票沿用相同的CUSIP和股东权利。"
+    },
+    "ja": {
+      "title": "DTCCとBroadridge、トークン化株式のオンチェーン議決権行使を計画",
+      "summary": "DTCCとBroadridgeは、オンチェーンの資産サービスとガバナンスを可能にします。最初はDTCがトークン化した株式の議決権行使です。開始は2027年上半期の予定で、規制当局の審査が前提です。",
+      "body": "2026年12月7日、DTCCとBroadridgeは、DTCがトークン化した株式の議決権行使（プロキシ投票）から、オンチェーンの資産サービスとガバナンスを可能にする計画を発表しました。開始は2027年上半期の予定で、規制当局の審査が前提です。\n\nBroadridgeのスマートコントラクトはDTCC Launchpadで試験済みで、ProxyVoteとProxyEdgeのサービスと連携します。特定のブロックチェーンに依存しない方式です。\n\nDTCCのTokenization Serviceは2026年10月28日に開始され、トークン化株式は同じCUSIPと株主権利を維持します。"
+    }
+  }
+}

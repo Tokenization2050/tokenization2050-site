@@ -128,5 +128,10 @@
       "name": "GitHub",
       "url": "https://github.com/Tokenization2050"
     }
-  ]
+  ],
+  "newsletter": {
+    "provider": "MailerLite",
+    "account": "2809140",
+    "form": "cGGTR2"
+  }
 }

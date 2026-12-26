@@ -1,0 +1,62 @@
+{
+  "id": "uk-digit-bloomberg-tradeweb",
+  "draft": false,
+  "title": "Bloomberg and Tradeweb to support trading of the UK digital gilt DIGIT",
+  "section": "bonds-credit",
+  "summary": "HM Treasury says Bloomberg and Tradeweb will support trading in DIGIT, with settlement on HSBC Orion or LSEG’s DSD platform and a link between the two.",
+  "body": "On 21 December 2026 HM Treasury announced that Bloomberg and Tradeweb will support trading in the UK’s digital gilt instrument, DIGIT.\n\nDIGIT can settle on HSBC Orion or on LSEG’s Digital Settlement Depository (DSD), with a link between the two systems. Prices will be visible from issuance. The pilot runs in the Digital Securities Sandbox.\n\nThe announcement gives no issuance amounts.",
+  "sources": [
+    {
+      "label": "HM Treasury and partners, Bloomberg, LSEG and Tradeweb to support trading in UK digital instrument",
+      "url": "https://www.gov.uk/government/news/bloomberg-lseg-and-tradeweb-to-support-trading-in-uk-digital-instrument",
+      "date": "2026-12-21"
+    }
+  ],
+  "publishedAt": "2026-12-21T09:00:00Z",
+  "tags": [
+    "digital-gilt",
+    "digit",
+    "hm-treasury",
+    "bonds"
+  ],
+  "isSample": false,
+  "image": "/assets/img/articles/uk-digit-bloomberg-tradeweb.gif",
+  "imageAlt": "Tokenization 2050 card: 2 systems. HSBC Orion and LSEG DSD for the UK digital gilt DIGIT.",
+  "translations": {
+    "it": {
+      "title": "Bloomberg e Tradeweb sosterranno la negoziazione del gilt digitale britannico DIGIT",
+      "summary": "Il Tesoro britannico annuncia che Bloomberg e Tradeweb sosterranno la negoziazione di DIGIT, con regolamento su HSBC Orion o sulla piattaforma DSD di LSEG e un collegamento tra le due.",
+      "body": "Il 21 dicembre 2026 il Tesoro britannico (HM Treasury) ha annunciato che Bloomberg e Tradeweb sosterranno la negoziazione dello strumento digitale DIGIT, il gilt digitale del Regno Unito.\n\nDIGIT può essere regolato su HSBC Orion o sul Digital Settlement Depository (DSD) di LSEG, con un collegamento tra i due sistemi. I prezzi saranno visibili fin dall’emissione. Il progetto pilota si svolge nel Digital Securities Sandbox.\n\nL’annuncio non indica importi di emissione."
+    },
+    "de": {
+      "title": "Bloomberg und Tradeweb unterstützen den Handel mit dem britischen Digital-Gilt DIGIT",
+      "summary": "HM Treasury teilt mit, dass Bloomberg und Tradeweb den Handel mit DIGIT unterstützen; abgewickelt wird über HSBC Orion oder LSEGs DSD-Plattform, beide sind verbunden.",
+      "body": "Am 21. Dezember 2026 gab HM Treasury bekannt, dass Bloomberg und Tradeweb den Handel mit dem digitalen britischen Staatsanleihe-Instrument DIGIT unterstützen werden.\n\nDIGIT kann über HSBC Orion oder über das Digital Settlement Depository (DSD) der LSEG abgewickelt werden; beide Systeme sind miteinander verbunden. Die Preise sind ab der Emission sichtbar. Das Pilotprojekt läuft in der Digital Securities Sandbox.\n\nEmissionsbeträge nennt die Mitteilung nicht."
+    },
+    "es": {
+      "title": "Bloomberg y Tradeweb apoyarán la negociación del gilt digital británico DIGIT",
+      "summary": "El Tesoro británico anuncia que Bloomberg y Tradeweb apoyarán la negociación de DIGIT, con liquidación en HSBC Orion o en la plataforma DSD de LSEG y un enlace entre ambas.",
+      "body": "El 21 de diciembre de 2026 el Tesoro británico (HM Treasury) anunció que Bloomberg y Tradeweb apoyarán la negociación del instrumento digital DIGIT, el gilt digital del Reino Unido.\n\nDIGIT puede liquidarse en HSBC Orion o en el Digital Settlement Depository (DSD) de LSEG, con un enlace entre ambos sistemas. Los precios serán visibles desde la emisión. El piloto se desarrolla en el Digital Securities Sandbox.\n\nEl anuncio no indica importes de emisión."
+    },
+    "fr": {
+      "title": "Bloomberg et Tradeweb soutiendront la négociation du gilt numérique britannique DIGIT",
+      "summary": "Le Trésor britannique annonce que Bloomberg et Tradeweb soutiendront la négociation de DIGIT, avec règlement sur HSBC Orion ou sur la plateforme DSD de LSEG et un lien entre les deux.",
+      "body": "Le 21 décembre 2026, HM Treasury a annoncé que Bloomberg et Tradeweb soutiendront la négociation de l’instrument numérique DIGIT, le gilt numérique du Royaume-Uni.\n\nDIGIT peut être réglé sur HSBC Orion ou sur le Digital Settlement Depository (DSD) de LSEG, avec un lien entre les deux systèmes. Les prix seront visibles dès l’émission. Le pilote se déroule dans le Digital Securities Sandbox.\n\nL’annonce ne donne aucun montant d’émission."
+    },
+    "hi": {
+      "title": "ब्लूमबर्ग और ट्रेडवेब ब्रिटेन के डिजिटल गिल्ट DIGIT के कारोबार में सहयोग करेंगे",
+      "summary": "ब्रिटिश ट्रेज़री के अनुसार ब्लूमबर्ग और ट्रेडवेब DIGIT के कारोबार में सहयोग करेंगे; निपटान HSBC Orion या LSEG के DSD प्लेटफ़ॉर्म पर होगा और दोनों आपस में जुड़े होंगे।",
+      "body": "21 दिसंबर 2026 को ब्रिटिश ट्रेज़री (HM Treasury) ने घोषणा की कि ब्लूमबर्ग और ट्रेडवेब ब्रिटेन के डिजिटल गिल्ट साधन DIGIT के कारोबार में सहयोग करेंगे।\n\nDIGIT का निपटान HSBC Orion या LSEG के Digital Settlement Depository (DSD) पर हो सकता है, और दोनों प्रणालियों के बीच कड़ी होगी। जारी होने के समय से ही कीमतें दिखेंगी। यह पायलट Digital Securities Sandbox में चल रहा है।\n\nघोषणा में जारी की जाने वाली राशि नहीं बताई गई है।"
+    },
+    "zh": {
+      "title": "彭博和Tradeweb将支持英国数字金边债券DIGIT的交易",
+      "summary": "英国财政部表示，彭博和Tradeweb将支持DIGIT的交易；结算可在汇丰Orion或伦敦证券交易所集团的DSD平台进行，两者之间设有连接。",
+      "body": "2026年12月21日，英国财政部（HM Treasury）宣布，彭博和Tradeweb将支持英国数字金边债券工具DIGIT的交易。\n\nDIGIT可在汇丰Orion或伦敦证券交易所集团（LSEG）的数字结算存管机构（DSD）结算，两个系统之间设有连接。价格自发行起即可见。该试点在数字证券沙盒（Digital Securities Sandbox）中进行。\n\n公告未给出发行金额。"
+    },
+    "ja": {
+      "title": "ブルームバーグとTradewebが英国のデジタル国債DIGITの取引を支援",
+      "summary": "英国財務省は、ブルームバーグとTradewebがDIGITの取引を支援すると発表しました。決済はHSBC OrionまたはLSEGのDSDで行われ、両者は接続されます。",
+      "body": "2026年12月21日、英国財務省（HM Treasury）は、ブルームバーグとTradewebが英国のデジタル国債商品DIGITの取引を支援すると発表しました。\n\nDIGITはHSBC Orion、またはLSEGのDigital Settlement Depository（DSD）で決済でき、両システムの間には接続があります。価格は発行時から確認できます。パイロットはDigital Securities Sandboxで実施されます。\n\n発表には発行額は示されていません。"
+    }
+  }
+}

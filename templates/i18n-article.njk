@@ -1,0 +1,28 @@
+{% extends "i18n-base.njk" %}
+{% from "_macros.njk" import newsletterBlock %}
+{% block ogType %}article{% endblock %}
+{% block content %}
+<div class="container">
+  <article class="article-page">
+    <header class="article-header">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="{{ lang.path }}">{{ t.home }}</a></nav>
+      <h1>{{ article.title }}</h1>
+      <div class="article-meta"><span>{{ byline }}</span><span>{{ article.date }}</span></div>
+      {% if t.note %}<p class="meta">{{ t.note }}</p>{% endif %}
+    </header>
+    {% if article.image %}<figure class="article-hero"><img src="{{ article.image }}" alt="{{ article.imageAlt }}" width="1080" height="1080"></figure>{% endif %}
+    <div class="article-summary">{{ article.summary }}</div>
+    <div class="article-body">{{ article.bodyHtml | safe }}</div>
+    {% if article.sources.length %}
+    <footer class="article-sources">
+      <h3>{{ t.sources }}</h3>
+      <ul class="sources-list">
+        {% for s in article.sources %}<li><a href="{{ s.url }}" target="_blank" rel="noopener noreferrer">{{ s.label }}</a>{% if s.date %}<span class="source-date"> · {{ s.date }}</span>{% endif %}</li>{% endfor %}
+      </ul>
+    </footer>
+    {% endif %}
+    {{ newsletterBlock(config, contactEmail, t.newsletter, t.newsletter_text) }}
+    <p><a href="{{ lang.path }}">← {{ t.back }}</a></p>
+  </article>
+</div>
+{% endblock %}

@@ -1,0 +1,68 @@
+{
+  "id": "ecb-pontes-cipollone",
+  "draft": false,
+  "title": "ECB’s Cipollone: Pontes now settles DLT trades in central bank money",
+  "section": "infrastructure",
+  "summary": "In an ECB interview, Piero Cipollone says Pontes, launched on 21 September 2026, has supported settlement of the ESM’s €1 billion digitally native bond, and that the EIB is expected to issue on DLT.",
+  "body": "In an interview conducted on 20 November and published on 30 November 2026, ECB Executive Board member Piero Cipollone described Pontes, the Eurosystem service launched on 21 September 2026 that settles DLT-based trades in central bank money.\n\nHe said Pontes supported settlement of the European Stability Mechanism’s €1 billion digitally native bond, that the EIB is expected to issue on DLT, and that French commercial paper, a €300 billion market, is moving to DLT. Appia, the longer-term blueprint, has no dates yet. A digital euro pilot is planned for 2027 with 36 payment service providers.",
+  "sources": [
+    {
+      "label": "ECB, interview with Piero Cipollone, 30 November 2026",
+      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+      "date": "2026-11-30"
+    },
+    {
+      "label": "ECB, press release on the launch of Pontes, 21 September 2026",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260921~e754847a7b.en.html",
+      "date": "2026-09-21"
+    }
+  ],
+  "publishedAt": "2026-11-30T09:00:00Z",
+  "tags": [
+    "ecb",
+    "pontes",
+    "appia",
+    "digital-euro",
+    "dlt"
+  ],
+  "isSample": false,
+  "image": "/assets/img/articles/ecb-pontes-cipollone.gif",
+  "imageAlt": "Tokenization 2050 card: €1bn. ESM digitally native bond settled via ECB Pontes.",
+  "translations": {
+    "it": {
+      "title": "Cipollone (BCE): Pontes regola ormai operazioni DLT in moneta di banca centrale",
+      "summary": "In un’intervista Piero Cipollone dice che Pontes, avviata il 21 settembre 2026, ha supportato il regolamento dell’obbligazione nativa digitale da 1 miliardo di euro dell’ESM e che la BEI dovrebbe emettere su DLT.",
+      "body": "In un’intervista condotta il 20 novembre e pubblicata il 30 novembre 2026, Piero Cipollone, membro del Comitato esecutivo della BCE, ha descritto Pontes, il servizio dell’Eurosistema avviato il 21 settembre 2026 che regola in moneta di banca centrale le operazioni basate su DLT.\n\nHa detto che Pontes ha supportato il regolamento dell’obbligazione nativa digitale da 1 miliardo di euro del Meccanismo europeo di stabilità, che la BEI dovrebbe emettere su DLT e che il commercial paper francese, un mercato da 300 miliardi di euro, si sta spostando su DLT. Per Appia, il progetto di lungo periodo, non ci sono ancora date. Un progetto pilota per l’euro digitale è previsto nel 2027 con 36 prestatori di servizi di pagamento."
+    },
+    "de": {
+      "title": "EZB-Direktor Cipollone: Pontes wickelt DLT-Geschäfte in Zentralbankgeld ab",
+      "summary": "In einem EZB-Interview sagt Piero Cipollone, Pontes (gestartet am 21. September 2026) habe die Abwicklung der digital begebenen 1-Milliarde-Euro-Anleihe des ESM unterstützt; die EIB soll auf DLT emittieren.",
+      "body": "In einem am 20. November geführten und am 30. November 2026 veröffentlichten Interview beschrieb Piero Cipollone, Mitglied des EZB-Direktoriums, Pontes, den am 21. September 2026 gestarteten Eurosystem-Dienst, der DLT-basierte Geschäfte in Zentralbankgeld abwickelt.\n\nEr sagte, Pontes habe die Abwicklung der digital begebenen 1-Milliarde-Euro-Anleihe des Europäischen Stabilitätsmechanismus unterstützt, die EIB werde voraussichtlich auf DLT emittieren, und französische Commercial Paper, ein Markt von 300 Milliarden Euro, wechselten auf DLT. Für Appia, die langfristige Blaupause, gibt es noch keine Termine. Ein Pilotprojekt zum digitalen Euro ist für 2027 mit 36 Zahlungsdienstleistern geplant."
+    },
+    "es": {
+      "title": "Cipollone (BCE): Pontes ya liquida operaciones DLT en dinero de banco central",
+      "summary": "En una entrevista, Piero Cipollone afirma que Pontes, lanzada el 21 de septiembre de 2026, ha apoyado la liquidación del bono nativo digital de 1.000 millones de euros del MEDE y que el BEI emitirá previsiblemente en DLT.",
+      "body": "En una entrevista realizada el 20 de noviembre y publicada el 30 de noviembre de 2026, Piero Cipollone, miembro del Comité Ejecutivo del BCE, describió Pontes, el servicio del Eurosistema lanzado el 21 de septiembre de 2026 que liquida en dinero de banco central operaciones basadas en DLT.\n\nDijo que Pontes ha apoyado la liquidación del bono nativo digital de 1.000 millones de euros del Mecanismo Europeo de Estabilidad, que se espera que el BEI emita en DLT y que el papel comercial francés, un mercado de 300.000 millones de euros, se traslada a DLT. Para Appia, el plan a más largo plazo, aún no hay fechas. Se prevé un piloto del euro digital en 2027 con 36 proveedores de servicios de pago."
+    },
+    "fr": {
+      "title": "Cipollone (BCE) : Pontes règle désormais des opérations DLT en monnaie de banque centrale",
+      "summary": "Dans un entretien, Piero Cipollone indique que Pontes, lancée le 21 septembre 2026, a soutenu le règlement de l’obligation nativement numérique d’1 milliard d’euros du MES et que la BEI devrait émettre sur DLT.",
+      "body": "Dans un entretien réalisé le 20 novembre et publié le 30 novembre 2026, Piero Cipollone, membre du directoire de la BCE, a décrit Pontes, le service de l’Eurosystème lancé le 21 septembre 2026 qui règle en monnaie de banque centrale des opérations fondées sur la DLT.\n\nIl a indiqué que Pontes a soutenu le règlement de l’obligation nativement numérique d’1 milliard d’euros du Mécanisme européen de stabilité, que la BEI devrait émettre sur DLT et que le papier commercial français, un marché de 300 milliards d’euros, passe sur DLT. Pour Appia, le projet à plus long terme, il n’y a pas encore de dates. Un pilote de l’euro numérique est prévu en 2027 avec 36 prestataires de services de paiement."
+    },
+    "hi": {
+      "title": "ECB के सिपोलोन: Pontes अब केंद्रीय बैंक मुद्रा में DLT सौदों का निपटान करता है",
+      "summary": "एक ECB साक्षात्कार में Piero Cipollone कहते हैं कि 21 सितंबर 2026 को शुरू हुए Pontes ने ESM के 1 अरब यूरो के डिजिटल रूप से जारी बॉन्ड के निपटान में सहयोग किया, और EIB से DLT पर जारी करने की उम्मीद है।",
+      "body": "20 नवंबर को लिए गए और 30 नवंबर 2026 को प्रकाशित साक्षात्कार में ECB की कार्यकारी बोर्ड के सदस्य Piero Cipollone ने Pontes का वर्णन किया, जो 21 सितंबर 2026 को शुरू हुई यूरोसिस्टम सेवा है और DLT आधारित सौदों का निपटान केंद्रीय बैंक मुद्रा में करती है।\n\nउन्होंने कहा कि Pontes ने यूरोपीय स्थिरता तंत्र (ESM) के 1 अरब यूरो के डिजिटल रूप से जारी बॉन्ड के निपटान में सहयोग किया, EIB से DLT पर जारी करने की उम्मीद है, और फ्रांसीसी कमर्शियल पेपर, 300 अरब यूरो का बाज़ार, DLT पर जा रहा है। दीर्घकालिक ब्लूप्रिंट Appia की अभी कोई तारीख़ नहीं है। डिजिटल यूरो का पायलट 2027 में 36 भुगतान सेवा प्रदाताओं के साथ नियोजित है।"
+    },
+    "zh": {
+      "title": "欧洲央行Cipollone：Pontes已能以央行货币结算DLT交易",
+      "summary": "欧洲央行理事会成员Piero Cipollone在访谈中表示，2026年9月21日上线的Pontes已支持欧洲稳定机制10亿欧元数字原生债券的结算，欧洲投资银行预计将在DLT上发行。",
+      "body": "在11月20日进行、2026年11月30日发布的访谈中，欧洲央行执行委员会成员Piero Cipollone介绍了Pontes，这是欧元体系于2026年9月21日推出的服务，以央行货币结算基于DLT的交易。\n\n他表示，Pontes已支持欧洲稳定机制（ESM）10亿欧元数字原生债券的结算，欧洲投资银行预计将在DLT上发行，法国商业票据（规模3000亿欧元）正转向DLT。长期蓝图Appia尚无时间表。数字欧元试点计划于2027年开展，涉及36家支付服务提供商。"
+    },
+    "ja": {
+      "title": "ECBのチポローネ氏：PontesでDLT取引を中央銀行マネーで決済",
+      "summary": "ECBのインタビューで、Piero Cipollone氏は、2026年9月21日に開始したPontesがESMの10億ユーロのデジタルネイティブ債の決済を支えたこと、EIBがDLTで発行する見通しであることを述べています。",
+      "body": "11月20日に行われ、2026年11月30日に公表されたインタビューで、ECB専務理事会メンバーのPiero Cipollone氏は、2026年9月21日に開始されたユーロシステムのサービスPontesについて説明しました。DLTベースの取引を中央銀行マネーで決済します。\n\n同氏は、Pontesが欧州安定メカニズム（ESM）の10億ユーロのデジタルネイティブ債の決済を支えたこと、EIBがDLTで発行する見通しであること、3,000億ユーロ規模のフランスのコマーシャルペーパーがDLTに移行しつつあることを述べました。長期的な青写真Appiaには、まだ時期は示されていません。デジタルユーロのパイロットは、36の決済サービス提供者とともに2027年に予定されています。"
+    }
+  }
+}

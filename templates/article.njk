@@ -1,5 +1,5 @@
 {% extends "base.njk" %}
-{% from "_macros.njk" import socialLinks, whatsappButton %}
+{% from "_macros.njk" import socialLinks, whatsappButton, newsletterBlock %}
 
 {% block title %}{{ article.title | replace("[SAMPLE] ", "") }} — Tokenization 2050{% endblock %}
 {% block description %}{{ article.summary }}{% endblock %}
@@ -37,7 +37,7 @@
       "height": 512
     }
   },
-  "image": ["{{ config.site.url }}{{ config.brand.shareImage }}"],
+  "image": ["{{ config.site.url }}{% if article.image %}{{ article.image }}{% else %}{{ config.brand.shareImage }}{% endif %}"],
   "mainEntityOfPage": "{{ config.site.url }}/{{ article.section }}/{{ article.id }}/",
   "articleSection": "{{ article.sectionName }}"
 }
@@ -74,6 +74,12 @@
         {% if article.readTime %}<span>{{ article.readTime }} min read</span>{% endif %}
       </div>
     </header>
+
+    {% if article.image %}
+    <figure class="article-hero">
+      <img src="{{ article.image }}" alt="{{ article.imageAlt }}" width="1080" height="1080" loading="eager">
+    </figure>
+    {% endif %}
 
     {# Summary box #}
     <div class="article-summary" itemprop="description">
@@ -126,6 +132,8 @@
     {% endif %}
 
   </article>
+
+  {{ newsletterBlock(config, contactEmail, "Get the next story first", "Weekly digest of tokenization news, data and analysis, with official sources linked. Unsubscribe anytime.") }}
 
   {# Related stories #}
   {% if relatedArticles and relatedArticles.length > 0 %}
