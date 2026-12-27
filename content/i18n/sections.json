@@ -1,0 +1,408 @@
+{
+ "it": {
+  "ui": {
+   "latest_tag": "Ultime",
+   "latest_news": "Ultime notizie",
+   "view_all": "Vedi tutti",
+   "more_menu": "Altro",
+   "empty": "Ancora nessun articolo in questa sezione. Torna presto.",
+   "menu": "Menu",
+   "sections": "Sezioni",
+   "follow_us": "Segui Tokenization 2050"
+  },
+  "sections": {
+   "markets": {
+    "name": "Mercati",
+    "description": "Movimenti, tendenze e analisi dei mercati degli asset tokenizzati."
+   },
+   "tokenized-funds": {
+    "name": "Fondi e Treasury",
+    "description": "Fondi monetari tokenizzati, prodotti su titoli di Stato e veicoli di fondi istituzionali."
+   },
+   "bonds-credit": {
+    "name": "Obbligazioni e credito",
+    "description": "Obbligazioni digitali, strumenti di credito tokenizzati e innovazione nel reddito fisso."
+   },
+   "stablecoins": {
+    "name": "Stablecoin e pagamenti",
+    "description": "Mercati delle stablecoin, sistemi di pagamento e infrastrutture per le valute digitali."
+   },
+   "real-estate": {
+    "name": "Immobiliare e mercati privati",
+    "description": "Immobili tokenizzati, private equity e asset alternativi."
+   },
+   "regulation": {
+    "name": "Normativa",
+    "description": "Sviluppi normativi in UE, Stati Uniti, Regno Unito, Asia e Medio Oriente."
+   },
+   "infrastructure": {
+    "name": "Infrastrutture e DLT",
+    "description": "Piattaforme blockchain, sistemi di regolamento, custodia e standard tecnologici."
+   },
+   "companies": {
+    "name": "Aziende e persone",
+    "description": "Notizie aziendali, nomine, partnership e round di finanziamento."
+   },
+   "analysis": {
+    "name": "Analisi",
+    "description": "Analisi approfondite, opinioni e commenti della redazione."
+   },
+   "data": {
+    "name": "Dati",
+    "description": ""
+   },
+   "glossary": {
+    "name": "Glossario",
+    "description": ""
+   }
+  }
+ },
+ "de": {
+  "ui": {
+   "latest_tag": "Aktuell",
+   "latest_news": "Aktuelle Nachrichten",
+   "view_all": "Alle anzeigen",
+   "more_menu": "Mehr",
+   "empty": "In dieser Rubrik gibt es noch keine Artikel. Schauen Sie bald wieder vorbei.",
+   "menu": "Menü",
+   "sections": "Rubriken",
+   "follow_us": "Tokenization 2050 folgen"
+  },
+  "sections": {
+   "markets": {
+    "name": "Märkte",
+    "description": "Marktbewegungen, Trends und Analysen zu tokenisierten Anlageklassen."
+   },
+   "tokenized-funds": {
+    "name": "Fonds & Treasuries",
+    "description": "Tokenisierte Geldmarktfonds, Staatsanleiheprodukte und institutionelle Fondsvehikel."
+   },
+   "bonds-credit": {
+    "name": "Anleihen & Kredit",
+    "description": "Digitale Anleihen, tokenisierte Kreditinstrumente und Innovation bei festverzinslichen Anlagen."
+   },
+   "stablecoins": {
+    "name": "Stablecoins & Zahlungen",
+    "description": "Stablecoin-Märkte, Zahlungssysteme und Infrastruktur für digitale Währungen."
+   },
+   "real-estate": {
+    "name": "Immobilien & Privatmärkte",
+    "description": "Tokenisierte Immobilien, Private Equity und alternative Anlageklassen."
+   },
+   "regulation": {
+    "name": "Regulierung",
+    "description": "Regulatorische Entwicklungen in der EU, den USA, Großbritannien, Asien und dem Nahen Osten."
+   },
+   "infrastructure": {
+    "name": "Infrastruktur & DLT",
+    "description": "Blockchain-Plattformen, Abwicklungssysteme, Verwahrung und technische Standards."
+   },
+   "companies": {
+    "name": "Unternehmen & Personen",
+    "description": "Unternehmensnachrichten, Personalwechsel, Partnerschaften und Finanzierungsrunden."
+   },
+   "analysis": {
+    "name": "Analyse",
+    "description": "Vertiefte Analysen, Meinungen und Kommentare der Redaktion."
+   },
+   "data": {
+    "name": "Daten",
+    "description": ""
+   },
+   "glossary": {
+    "name": "Glossar",
+    "description": ""
+   }
+  }
+ },
+ "es": {
+  "ui": {
+   "latest_tag": "Última hora",
+   "latest_news": "Últimas noticias",
+   "view_all": "Ver todo",
+   "more_menu": "Más",
+   "empty": "Todavía no hay artículos en esta sección. Vuelva pronto.",
+   "menu": "Menú",
+   "sections": "Secciones",
+   "follow_us": "Siga a Tokenization 2050"
+  },
+  "sections": {
+   "markets": {
+    "name": "Mercados",
+    "description": "Movimientos, tendencias y análisis de los mercados de activos tokenizados."
+   },
+   "tokenized-funds": {
+    "name": "Fondos y Treasuries",
+    "description": "Fondos monetarios tokenizados, productos de deuda pública y vehículos de fondos institucionales."
+   },
+   "bonds-credit": {
+    "name": "Bonos y crédito",
+    "description": "Bonos digitales, instrumentos de crédito tokenizados e innovación en renta fija."
+   },
+   "stablecoins": {
+    "name": "Stablecoins y pagos",
+    "description": "Mercados de stablecoins, sistemas de pago e infraestructura de monedas digitales."
+   },
+   "real-estate": {
+    "name": "Inmobiliario y mercados privados",
+    "description": "Inmuebles tokenizados, capital privado y activos alternativos."
+   },
+   "regulation": {
+    "name": "Regulación",
+    "description": "Novedades regulatorias en la UE, Estados Unidos, Reino Unido, Asia y Oriente Medio."
+   },
+   "infrastructure": {
+    "name": "Infraestructura y DLT",
+    "description": "Plataformas blockchain, sistemas de liquidación, custodia y estándares tecnológicos."
+   },
+   "companies": {
+    "name": "Empresas y personas",
+    "description": "Noticias corporativas, nombramientos, alianzas y rondas de financiación."
+   },
+   "analysis": {
+    "name": "Análisis",
+    "description": "Análisis en profundidad, opinión y comentarios de la redacción."
+   },
+   "data": {
+    "name": "Datos",
+    "description": ""
+   },
+   "glossary": {
+    "name": "Glosario",
+    "description": ""
+   }
+  }
+ },
+ "fr": {
+  "ui": {
+   "latest_tag": "À la une",
+   "latest_news": "Dernières actualités",
+   "view_all": "Voir tout",
+   "more_menu": "Plus",
+   "empty": "Aucun article dans cette rubrique pour le moment. Revenez bientôt.",
+   "menu": "Menu",
+   "sections": "Rubriques",
+   "follow_us": "Suivre Tokenization 2050"
+  },
+  "sections": {
+   "markets": {
+    "name": "Marchés",
+    "description": "Mouvements, tendances et analyses des marchés d’actifs tokenisés."
+   },
+   "tokenized-funds": {
+    "name": "Fonds",
+    "description": "Fonds monétaires tokenisés, produits sur titres d’État et véhicules de fonds institutionnels."
+   },
+   "bonds-credit": {
+    "name": "Obligations et crédit",
+    "description": "Obligations numériques, instruments de crédit tokenisés et innovation obligataire."
+   },
+   "stablecoins": {
+    "name": "Stablecoins",
+    "description": "Marchés des stablecoins, systèmes de paiement et infrastructures des monnaies numériques."
+   },
+   "real-estate": {
+    "name": "Immobilier et marchés privés",
+    "description": "Immobilier tokenisé, capital-investissement et actifs alternatifs."
+   },
+   "regulation": {
+    "name": "Réglementation",
+    "description": "Évolutions réglementaires dans l’UE, aux États-Unis, au Royaume-Uni, en Asie et au Moyen-Orient."
+   },
+   "infrastructure": {
+    "name": "Infrastructures et DLT",
+    "description": "Plateformes blockchain, systèmes de règlement, conservation et normes technologiques."
+   },
+   "companies": {
+    "name": "Entreprises et personnalités",
+    "description": "Actualités des entreprises, nominations, partenariats et levées de fonds."
+   },
+   "analysis": {
+    "name": "Analyses",
+    "description": "Analyses approfondies, opinions et commentaires de la rédaction."
+   },
+   "data": {
+    "name": "Données",
+    "description": ""
+   },
+   "glossary": {
+    "name": "Glossaire",
+    "description": ""
+   }
+  }
+ },
+ "hi": {
+  "ui": {
+   "latest_tag": "ताज़ा",
+   "latest_news": "ताज़ा समाचार",
+   "view_all": "सभी देखें",
+   "more_menu": "और",
+   "empty": "इस अनुभाग में अभी कोई लेख नहीं है। जल्द ही फिर देखें।",
+   "menu": "मेन्यू",
+   "sections": "अनुभाग",
+   "follow_us": "Tokenization 2050 को फ़ॉलो करें"
+  },
+  "sections": {
+   "markets": {
+    "name": "बाज़ार",
+    "description": "टोकनाइज़्ड परिसंपत्तियों के बाज़ार की हलचल, रुझान और विश्लेषण।"
+   },
+   "tokenized-funds": {
+    "name": "फंड और ट्रेज़री",
+    "description": "टोकनाइज़्ड मनी मार्केट फंड, सरकारी प्रतिभूति उत्पाद और संस्थागत फंड।"
+   },
+   "bonds-credit": {
+    "name": "बॉन्ड और क्रेडिट",
+    "description": "डिजिटल बॉन्ड, टोकनाइज़्ड क्रेडिट साधन और फिक्स्ड इनकम में नवाचार।"
+   },
+   "stablecoins": {
+    "name": "स्टेबलकॉइन और भुगतान",
+    "description": "स्टेबलकॉइन बाज़ार, भुगतान प्रणालियाँ और डिजिटल मुद्रा का इन्फ्रास्ट्रक्चर।"
+   },
+   "real-estate": {
+    "name": "रियल एस्टेट और निजी बाज़ार",
+    "description": "टोकनाइज़्ड रियल एस्टेट, प्राइवेट इक्विटी और वैकल्पिक परिसंपत्तियाँ।"
+   },
+   "regulation": {
+    "name": "विनियमन",
+    "description": "यूरोपीय संघ, अमेरिका, ब्रिटेन, एशिया और मध्य पूर्व में नियामकीय बदलाव।"
+   },
+   "infrastructure": {
+    "name": "इन्फ्रास्ट्रक्चर और DLT",
+    "description": "ब्लॉकचेन प्लेटफ़ॉर्म, सेटलमेंट प्रणालियाँ, कस्टडी और तकनीकी मानक।"
+   },
+   "companies": {
+    "name": "कंपनियाँ और लोग",
+    "description": "कंपनी समाचार, नियुक्तियाँ, साझेदारियाँ और फंडिंग राउंड।"
+   },
+   "analysis": {
+    "name": "विश्लेषण",
+    "description": "संपादकीय टीम के गहन विश्लेषण, विचार और टिप्पणियाँ।"
+   },
+   "data": {
+    "name": "डेटा",
+    "description": ""
+   },
+   "glossary": {
+    "name": "शब्दावली",
+    "description": ""
+   }
+  }
+ },
+ "zh": {
+  "ui": {
+   "latest_tag": "最新",
+   "latest_news": "最新资讯",
+   "view_all": "查看全部",
+   "more_menu": "更多",
+   "empty": "本栏目暂无文章，敬请期待。",
+   "menu": "菜单",
+   "sections": "栏目",
+   "follow_us": "关注 Tokenization 2050"
+  },
+  "sections": {
+   "markets": {
+    "name": "市场",
+    "description": "代币化资产市场的动态、趋势与分析。"
+   },
+   "tokenized-funds": {
+    "name": "代币化基金与国债",
+    "description": "代币化货币市场基金、国债产品及机构基金工具。"
+   },
+   "bonds-credit": {
+    "name": "债券与信贷",
+    "description": "数字债券、代币化信贷工具与固定收益创新。"
+   },
+   "stablecoins": {
+    "name": "稳定币与支付",
+    "description": "稳定币市场、支付通道与数字货币基础设施。"
+   },
+   "real-estate": {
+    "name": "房地产与私募市场",
+    "description": "代币化房地产、私募股权与另类资产。"
+   },
+   "regulation": {
+    "name": "监管",
+    "description": "欧盟、美国、英国、亚洲和中东的监管动态。"
+   },
+   "infrastructure": {
+    "name": "基础设施与 DLT",
+    "description": "区块链平台、结算系统、托管方案与技术标准。"
+   },
+   "companies": {
+    "name": "公司与人物",
+    "description": "公司新闻、高管变动、合作与融资。"
+   },
+   "analysis": {
+    "name": "分析",
+    "description": "编辑团队的深度分析、观点与评论。"
+   },
+   "data": {
+    "name": "数据",
+    "description": ""
+   },
+   "glossary": {
+    "name": "术语表",
+    "description": ""
+   }
+  }
+ },
+ "ja": {
+  "ui": {
+   "latest_tag": "最新",
+   "latest_news": "最新ニュース",
+   "view_all": "すべて見る",
+   "more_menu": "その他",
+   "empty": "このセクションにはまだ記事がありません。近日公開予定です。",
+   "menu": "メニュー",
+   "sections": "セクション",
+   "follow_us": "Tokenization 2050 をフォロー"
+  },
+  "sections": {
+   "markets": {
+    "name": "マーケット",
+    "description": "トークン化資産市場の動き、トレンド、分析。"
+   },
+   "tokenized-funds": {
+    "name": "トークン化ファンド・国債",
+    "description": "トークン化されたMMF、国債関連商品、機関投資家向けファンド。"
+   },
+   "bonds-credit": {
+    "name": "債券・クレジット",
+    "description": "デジタル債券、トークン化クレジット商品、債券市場の革新。"
+   },
+   "stablecoins": {
+    "name": "ステーブルコイン・決済",
+    "description": "ステーブルコイン市場、決済網、デジタル通貨のインフラ。"
+   },
+   "real-estate": {
+    "name": "不動産・プライベート市場",
+    "description": "トークン化不動産、プライベートエクイティ、オルタナティブ資産。"
+   },
+   "regulation": {
+    "name": "規制",
+    "description": "EU、米国、英国、アジア、中東の規制動向。"
+   },
+   "infrastructure": {
+    "name": "インフラ・DLT",
+    "description": "ブロックチェーン基盤、決済システム、カストディ、技術標準。"
+   },
+   "companies": {
+    "name": "企業・人物",
+    "description": "企業ニュース、人事、提携、資金調達。"
+   },
+   "analysis": {
+    "name": "分析",
+    "description": "編集チームによる詳細な分析、オピニオン、解説。"
+   },
+   "data": {
+    "name": "データ",
+    "description": ""
+   },
+   "glossary": {
+    "name": "用語集",
+    "description": ""
+   }
+  }
+ }
+}
