@@ -427,6 +427,7 @@ for (const section of config.sections) {
   const sectionArticles = articles.filter((a) => a.section === section.slug);
   const html = nunjucks.render('section.njk', {
     ...common,
+    altUrls: altAll(section.slug + '/'),
     pageTitle: section.name,
     currentSection: section.slug,
     section,
