@@ -1,4 +1,5 @@
 {% from "_macros.njk" import socialLinks, whatsappButton, langSwitcher %}
+{% macro navItem(slug, sec, lang, cur) %}<li><a href="{% if slug === 'data' or slug === 'glossary' %}/{{ slug }}/{% else %}{{ lang.path }}{{ slug }}/{% endif %}"{% if cur === slug %} aria-current="page"{% endif %}>{{ sec[slug].name }}</a></li>{% endmacro %}
 <!DOCTYPE html>
 <html lang="{{ lang.code }}">
 <head>
@@ -35,20 +36,56 @@
         <a href="{{ lang.path }}" class="site-logo" aria-label="Tokenization 2050">
           <img src="{{ config.brand.logo }}" alt="Tokenization 2050" width="{{ config.brand.logoWidth }}" height="{{ config.brand.logoHeight }}">
         </a>
+        <button class="nav-toggle" aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') === 'true' ? 'false' : 'true'); document.querySelector('.site-nav').classList.toggle('open');">
+          ☰ {{ s.menu }}
+        </button>
         <div class="header-right">
+          <span class="header-date">{{ headerDate }}</span>
           {{ socialLinks(social, 16, "social-links--header") }}
           {% if whatsapp %}{{ whatsappButton(whatsapp, t.follow, "btn-whatsapp--header") }}{% endif %}
         </div>
         {{ langSwitcher(langs, lang.code, altUrls) }}
       </div>
-      <nav class="site-nav i18n-nav open" aria-label="Main navigation">
+      <nav class="site-nav" aria-label="Main navigation">
         <ul class="nav-list">
-          <li><a href="{{ lang.path }}">{{ t.home }}</a></li>
-          <li><a href="{{ lang.path }}what-is-tokenization/">{{ t.what }}</a></li>
+          <li><a href="{{ lang.path }}what-is-tokenization/"{% if currentSection === 'what' %} aria-current="page"{% endif %}>{{ t.what }}</a></li>
+          {% for slug in config.nav.primary %}{{ navItem(slug, sec, lang, currentSection) }}
+          {% endfor %}
+          {% if config.nav.secondary.length %}
+          <li class="nav-more{% if currentSection in config.nav.secondary %} is-current{% endif %}">
+            <button type="button" class="nav-more-toggle" aria-expanded="false" aria-controls="nav-more-list">{{ s.more_menu }} <span aria-hidden="true">▾</span></button>
+            <ul id="nav-more-list" class="nav-more-list">
+              {% for slug in config.nav.secondary %}{{ navItem(slug, sec, lang, currentSection) }}
+              {% endfor %}
+            </ul>
+          </li>
+          {% endif %}
         </ul>
       </nav>
     </div>
   </header>
+  {% if headlines.length %}
+  <div class="latest-strip" role="region" aria-label="{{ s.latest_news }}">
+    <div class="container latest-strip-inner">
+      <span class="latest-strip-label">{{ s.latest_tag }}</span>
+      <ul class="latest-strip-list">
+        {% for h in headlines %}
+        <li class="latest-strip-item{% if loop.first %} is-active{% endif %}"{% if not loop.first %} hidden{% endif %}>
+          <a href="{{ h.url }}">{{ h.title }}</a>
+          <span class="latest-strip-time">{{ h.date }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+      {% if headlines.length > 1 %}
+      <div class="latest-strip-controls" hidden>
+        <button type="button" data-dir="-1"><span class="sr-only">Previous</span><span aria-hidden="true">‹</span></button>
+        <button type="button" class="latest-strip-pause" aria-pressed="false"><span class="sr-only">Pause</span><span aria-hidden="true">❚❚</span></button>
+        <button type="button" data-dir="1"><span class="sr-only">Next</span><span aria-hidden="true">›</span></button>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+  {% endif %}
   <main id="main-content">
     {% block content %}{% endblock %}
   </main>
@@ -58,9 +95,20 @@
         <div class="footer-brand">
           <a href="{{ lang.path }}" class="site-logo"><img src="{{ config.brand.logo }}" alt="Tokenization 2050" width="{{ config.brand.logoWidth }}" height="{{ config.brand.logoHeight }}" loading="lazy"></a>
           <p>{{ t.tag }}</p>
+          {% if social.length %}
+          <p class="footer-follow">{{ s.follow_us }}</p>
+          {{ socialLinks(social, 20, "social-links--footer") }}
+          {% endif %}
           {% if contactEmail %}<p class="footer-email"><a href="mailto:{{ contactEmail }}">{{ contactEmail }}</a></p>{% endif %}
         </div>
         <div class="footer-nav">
+          <div class="footer-nav-group">
+            <h2>{{ s.sections }}</h2>
+            <ul>
+              {% for x in config.sections %}{% if x.slug !== 'data' and x.slug !== 'glossary' %}{{ navItem(x.slug, sec, lang, "") }}{% endif %}
+              {% endfor %}
+            </ul>
+          </div>
           <div class="footer-nav-group">
             <h2>{{ t.legal }}</h2>
             <ul>

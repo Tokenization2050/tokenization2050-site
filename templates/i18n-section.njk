@@ -1,0 +1,24 @@
+{% extends "i18n-base.njk" %}
+{% block content %}
+<div class="container">
+  <div class="section-page">
+    <header class="section-page-header">
+      <h1>{{ sec[currentSection].name }}</h1>
+      <p>{{ sec[currentSection].description }}</p>
+    </header>
+    {% if list.length %}
+    <ul class="section-articles-list">
+      {% for a in list %}
+      <li>
+        <h3><a href="{{ a.url }}">{{ a.title }}</a></h3>
+        <p class="article-excerpt">{{ a.summary }}</p>
+        <p class="meta">{{ config.site.byline }} · {{ a.date }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <div class="section-empty"><p>{{ s.empty }}</p></div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

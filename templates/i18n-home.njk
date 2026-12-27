@@ -1,27 +1,43 @@
 {% extends "i18n-base.njk" %}
 {% from "_macros.njk" import newsletterBlock %}
+{# Same layout as the English home (home.njk) #}
 {% block content %}
 <div class="container">
-  <section class="home-intro">
-    <h1>{{ t.hero }}</h1>
-    <p>{{ t.hero_text }}</p>
-    <p class="what-link"><a href="{{ lang.path }}what-is-tokenization/">{{ t.cta }} →</a></p>
-  </section>
+  <h1 class="sr-only">{{ t.hero }}</h1>
   {% if lead %}
-  <section class="lead-section i18n-lead">
+  <section class="lead-section">
     <article class="lead-story">
       {% if lead.image %}<a href="{{ lead.url }}" class="lead-image"><img src="{{ lead.image }}" alt="{{ lead.imageAlt }}" width="1080" height="1080"></a>{% endif %}
+      <span class="section-label"><a href="{{ lang.path }}{{ lead.section }}/">{{ sec[lead.section].name }}</a></span>
       <h2><a href="{{ lead.url }}">{{ lead.title }}</a></h2>
       <p class="lead-summary">{{ lead.summary }}</p>
       <p class="meta">{{ config.site.byline }} · {{ lead.date }}</p>
     </article>
+    <aside class="latest-news">
+      <h3>{{ s.latest_news }}</h3>
+      <ul class="latest-list">
+        {% for a in latest %}
+        <li>
+          <div class="latest-section">{{ sec[a.section].name }}</div>
+          <h4><a href="{{ a.url }}">{{ a.title }}</a></h4>
+          <p class="meta">{{ a.date }}</p>
+        </li>
+        {% endfor %}
+      </ul>
+    </aside>
   </section>
-  <section class="section-preview">
-    <div class="section-header"><h3>{{ t.latest }}</h3></div>
+  {% endif %}
+  <p class="what-link"><a href="{{ lang.path }}what-is-tokenization/">{{ t.cta }} →</a></p>
+  {% for slug, list in bySection %}
+  <section class="section-preview reveal">
+    <div class="section-header">
+      <h3>{{ sec[slug].name }}</h3>
+      <a href="{{ lang.path }}{{ slug }}/" class="view-all">{{ s.view_all }} →</a>
+    </div>
     <div class="cards-grid">
-      {% for a in items %}
+      {% for a in list %}
       <div class="story-card">
-        {% if a.image %}<a href="{{ a.url }}" class="card-image"><img src="{{ a.image }}" alt="{{ a.imageAlt }}" width="1080" height="1080" loading="lazy"></a>{% endif %}
+        <span class="card-section">{{ sec[slug].name }}</span>
         <h4><a href="{{ a.url }}">{{ a.title }}</a></h4>
         <p class="card-summary">{{ a.summary }}</p>
         <p class="meta">{{ a.date }}</p>
@@ -29,7 +45,7 @@
       {% endfor %}
     </div>
   </section>
-  {% endif %}
+  {% endfor %}
   {{ newsletterBlock(config, contactEmail, t.newsletter, t.newsletter_text) }}
 </div>
 {% endblock %}

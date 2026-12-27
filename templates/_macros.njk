@@ -38,24 +38,8 @@
 
 
 {# Newsletter sign-up block (home page and end of every article).
-   Privacy by design: nothing is loaded from MailerLite until the visitor
-   clicks the button; site.js then inserts the embedded form (config.newsletter).
-   Without JavaScript the visitor is asked to write to the contact address. #}
-{% macro newsletterBlock(config, contactEmail, heading, text) %}
-{% if config.newsletter %}
-<section class="newsletter-cta reveal" aria-label="Newsletter signup">
-  <div class="newsletter-inner">
-    <h3>{{ heading or "Stay Informed" }}</h3>
-    <p>{{ text or "Weekly digest of tokenization news, data, and analysis. No spam, unsubscribe anytime." }}</p>
-    <div class="newsletter-embed" data-ml-account="{{ config.newsletter.account }}" data-ml-form="{{ config.newsletter.form }}">
-      <button type="button" class="newsletter-open" hidden>Subscribe to the newsletter</button>
-      <noscript><p class="newsletter-note">Please enable JavaScript to subscribe{% if contactEmail %}, or write to <a href="mailto:{{ contactEmail }}">{{ contactEmail }}</a>{% endif %}.</p></noscript>
-      <p class="newsletter-note">The sign-up form is provided by our email service, {{ config.newsletter.provider }}. It loads only when you click the button. See our <a href="/privacy/">Privacy Policy</a>.</p>
-    </div>
-  </div>
-</section>
-{% endif %}
-{% endmacro %}
+   Empty until a new email provider is connected. #}
+{% macro newsletterBlock(config, contactEmail, heading, text) %}{% endmacro %}
 
 
 {# Language switcher (flags, no JavaScript): <details> dropdown. `alt` maps language code to the URL of the same page, when it exists; otherwise the link goes to that language's home. #}
